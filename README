@@ -16,7 +16,7 @@ Private NEMAR copy of a public fNIRS data release, converted to BIDS-NIRS (BIDS 
 
 - Recordings converted: 7 of 7 selected (table files in the release); subjects: 1; total duration: 7.989 h.
 - fNIRS recording files found by the census, by format: {'table': 7}. Only the table files were converted.
-- Other files in the release, not converted (file type: count, from the census inventory): {'wmv': 9, 'csv': 7, 'mp4': 6}. They stay available from the source repository.
+- Other files in the release, not converted (file type: count, from the census inventory): {'wmv': 9, 'mp4': 6}. They stay available from the source repository.
 - Tasks (BIDS task labels): yoga.
 - BIDS channel types in the converted files (channel count over all runs): {'NIRSCWAMPLITUDE': 280}. channels.tsv units are n/a unless the SNIRF file states a dataUnit.
 
@@ -33,7 +33,7 @@ Private NEMAR copy of a public fNIRS data release, converted to BIDS-NIRS (BIDS 
 - No signal was filtered, resampled, cropped or rescaled. The conversion was checked by re-reading every output SNIRF and comparing samples, time vector and channel list with the source file (all equal), and by counting events independently in the source.
 - 7 of 7 converted files open with mne.io.read_raw_snirf (MNE-Python).
 - Original files are not included under sourcedata/ in this copy (they keep acquisition dates and source folder names that this copy removes); they remain available from the source repository.
-- Notes from the readers: merged multi-stream export: only rows with the fNIRS signal columns filled are kept (rows of other streams dropped); time relative to the first kept row; source/detector indices from the column names.
+- Notes from the readers: 4 channel(s) hold NaN samples in the source (cells empty or "nan"); kept as NaN; 6 channel(s) hold NaN samples in the source (cells empty or "nan"); kept as NaN; 8 channel(s) hold NaN samples in the source (cells empty or "nan"); kept as NaN; merged multi-stream export: only rows with the fNIRS signal columns filled are kept (rows of other streams dropped); time relative to the first kept row; source/detector indices from the column names.
 
 ## Optode positions
 

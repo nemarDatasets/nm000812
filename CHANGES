@@ -1,0 +1,6 @@
+1.0.1 2026-11-05
+  - Data correction: the first conversion dropped every sample row in which any channel held NaN (table reader option
+    keep_filled_rows). Five of the seven recordings lost samples (sub-01 ses-2, ses-3, ses-4, ses-5, ses-7). The SNIRF files now
+    keep every row of the source export; NaN cells stay NaN. Sidecars, README and code/summary.json updated accordingly.
+1.0.0 2026-11-05
+  - Initial private deposit.

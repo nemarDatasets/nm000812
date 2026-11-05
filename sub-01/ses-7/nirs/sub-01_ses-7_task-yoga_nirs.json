@@ -7,6 +7,5 @@
   "RecordingDuration": 3949.95,
   "RecordingType": "continuous",
   "Manufacturer": "NIRx",
-  "ManufacturersModelName": "NIRSport",
-  "SamplingFrequencyNote": "SamplingFrequency is 1 / median sample interval: the time vector is not exactly regular; the exact sample times are in the SNIRF time array"
+  "ManufacturersModelName": "NIRSport"
 }
