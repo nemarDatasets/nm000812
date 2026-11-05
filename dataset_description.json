@@ -1,0 +1,30 @@
+{
+  "Name": "The Ashtanga Vinyasa Yoga Data Set (fNIRS)",
+  "BIDSVersion": "1.10.0",
+  "DatasetType": "raw",
+  "License": "CC-BY-4.0",
+  "Authors": [
+    "Dybvik, Henrikke",
+    "Steinert, Martin"
+  ],
+  "ReferencesAndLinks": [
+    "https://doi.org/10.17605/osf.io/f8sq3",
+    "https://osf.io/f8sq3",
+    "https://doi.org/10.3390/brainsci11060742"
+  ],
+  "GeneratedBy": [
+    {
+      "Name": "fnirs_bids converter (ieeg-discovery-agent, scripts/fnirs_bids)",
+      "Version": "7c18783a3b",
+      "CodeURL": "https://github.com/bruAristimunha/ieeg-discovery-agent/tree/fnirs-bids/scripts/fnirs_bids",
+      "Description": "Conversion of the public release to BIDS-NIRS for a private NEMAR copy"
+    }
+  ],
+  "SourceDatasets": [
+    {
+      "DOI": "doi:10.17605/osf.io/f8sq3",
+      "URL": "https://osf.io/f8sq3"
+    }
+  ],
+  "HowToAcknowledge": "Please cite the original data release and the associated paper (doi:10.3390/brainsci11060742)."
+}
