@@ -1,6 +1,11 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
+  "title": "The Ashtanga Vinyasa Yoga Data Set (fNIRS)",
+  "description": "Single-participant fNIRS recordings acquired during seven Ashtanga Vinyasa yoga sessions practiced in a home setting. The dataset contains continuous-wave fNIRS amplitude data (760/850 nm, 20 source-detector pairs, about 7.8 Hz) totaling roughly 8 hours, converted to BIDS-NIRS in SNIRF format. It supports study of real-world, movement-rich brain activity measurement with wearable fNIRS.",
+  "methods_description": "A single-subject observational design: one participant practiced Ashtanga yoga in their own apartment seven times between April and September 2020 while wearing a wearable NIRx fNIRS system. Data were recorded through iMotions 8.1 as merged multi-stream exports, with simultaneous EEG, ECG in one session, and video, which are not converted here.",
+  "license": "CC-BY-4.0",
+  "dataset_type": "raw",
   "authors": {
     "Dybvik, Henrikke": {
       "orcid": "0000-0003-1076-9684"
@@ -9,6 +14,28 @@
       "orcid": "0000-0002-8366-0201"
     }
   },
+  "keywords": [
+    {
+      "term": "fNIRS"
+    },
+    {
+      "term": "Near-infrared spectroscopy"
+    },
+    {
+      "term": "Yoga",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D015013"
+    },
+    {
+      "term": "Ashtanga Vinyasa"
+    },
+    {
+      "term": "real-world brain imaging"
+    },
+    {
+      "term": "wearable neuroimaging"
+    }
+  ],
   "related_identifiers": [
     {
       "identifier": "10.17605/osf.io/f8sq3",
@@ -31,47 +58,18 @@
       "relation_type": "IsDescribedBy"
     }
   ],
-  "title": "The Ashtanga Vinyasa Yoga Data Set (fNIRS)",
-  "license": "CC-BY-4.0",
-  "dataset_type": "raw",
   "resource_type_general": "Dataset",
+  "resource_type_specific": "fNIRS Dataset",
   "modalities": [
     "nirs"
   ],
-  "resource_type_specific": "fNIRS Dataset",
   "sizes": [
-    "66.94 MB (8 files)"
+    "121 MB (13 files)"
   ],
   "formats": [
     ".json",
     ".snirf",
     ".tsv"
   ],
-  "description": "A single-participant fNIRS dataset recorded during seven real-world Ashtanga Vinyasa yoga sessions performed in the participant's own apartment between April and September 2020. Continuous-wave fNIRS data (760/850 nm, 20 source-detector pairs, about 7.8 Hz) were converted to BIDS-NIRS in SNIRF format, totalling about 8 hours of recordings. The dataset supports study of brain activity during naturalistic physical practice with wearable neuroimaging.",
-  "methods_description": "Wearable NIRx fNIRS (760/850 nm, 20 source-detector pairs) recorded via iMotions 8.1 during seven yoga sessions, with simultaneous LSL EEG at 250 Hz and Shimmer ECG in one session. Raw light-intensity tables were converted to SNIRF CW amplitude channels without filtering or resampling.",
-  "keywords": [
-    {
-      "term": "fNIRS"
-    },
-    {
-      "term": "Spectroscopy, Near-Infrared",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
-    },
-    {
-      "term": "Yoga",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D015013"
-    },
-    {
-      "term": "real-world neuroimaging"
-    },
-    {
-      "term": "wearable sensors"
-    },
-    {
-      "term": "single-subject study"
-    }
-  ],
-  "source_hash": "97aee43f8b27048fee0ec16b47bb815d8bf3880a82f1937c3beacd3deb84503e"
+  "source_hash": "1d40c17f04bb74953025ba4472e38205cca1bba189f1ce929ced0b7a53ddb0cc"
 }
