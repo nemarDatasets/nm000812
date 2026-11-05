@@ -1,5 +1,5 @@
 {
-  "Name": "The Ashtanga Vinyasa Yoga Data Set (fNIRS)",
+  "Name": "Real-world fNIRS during Ashtanga Vinyasa yoga (Dybvik and Steinert 2021)",
   "BIDSVersion": "1.10.0",
   "DatasetType": "raw",
   "License": "CC-BY-4.0",

@@ -1,0 +1,18 @@
+{
+ "id": "osf_f8sq3",
+ "cid": "osf:f8sq3",
+ "decision": "convert",
+ "reason": "",
+ "family": "table",
+ "fam_order": "4",
+ "hours": "unknown",
+ "participants": "unknown",
+ "format": "generic:csv",
+ "device": "unknown",
+ "licence": "CC-BY-4.0",
+ "size_gb": "13.49",
+ "n_files": "8",
+ "bids_compliant": "no",
+ "local_path": "/voyager/ceph/groups/sdp190/bpinto/fnirs500-20261103/data/osf/f8sq3",
+ "title": "The Ashtanga Vinyasa Yoga Data Set"
+}

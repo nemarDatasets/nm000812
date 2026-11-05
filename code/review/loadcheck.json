@@ -1,0 +1,224 @@
+{
+ "id": "osf_f8sq3",
+ "n_files": 7,
+ "checked": 7,
+ "files": [
+  {
+   "file": "sub-01/ses-1/nirs/sub-01_ses-1_task-yoga_nirs.snirf",
+   "warnings": [
+    "Did not find any events.tsv associated with sub-01_ses-1_task-yoga.\n\nThe search strings were:\n/voyager/ceph/groups/sdp19",
+    "Extraction of measurement date from SNIRF file failed. The date is being set to January 1st, 2000, instead of unknownunk"
+   ],
+   "n_ch": 40,
+   "types": {
+    "fnirs_cw_amplitude": 40
+   },
+   "n_fnirs": 40,
+   "sfreq": 7.8125,
+   "n_times": 23673,
+   "sidecar_sfreq": 7.8125,
+   "sfreq_match": true,
+   "events_tsv": null,
+   "annotations": 0,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.20758385211229324
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-01/ses-2/nirs/sub-01_ses-2_task-yoga_nirs.snirf",
+   "warnings": [
+    "Did not find any events.tsv associated with sub-01_ses-2_task-yoga.\n\nThe search strings were:\n/voyager/ceph/groups/sdp19",
+    "Extraction of measurement date from SNIRF file failed. The date is being set to January 1st, 2000, instead of unknownunk",
+    "Found jitter of 539811.776204% in sample times. Note that MNE-Python does not currently support SNIRF files with non-uni"
+   ],
+   "n_ch": 40,
+   "types": {
+    "fnirs_cw_amplitude": 40
+   },
+   "n_fnirs": 40,
+   "sfreq": 7.7734106689151865,
+   "n_times": 29017,
+   "sidecar_sfreq": 7.8125,
+   "sfreq_match": true,
+   "events_tsv": null,
+   "annotations": 0,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.16967514902353287
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-01/ses-3/nirs/sub-01_ses-3_task-yoga_nirs.snirf",
+   "warnings": [
+    "Did not find any events.tsv associated with sub-01_ses-3_task-yoga.\n\nThe search strings were:\n/voyager/ceph/groups/sdp19",
+    "Extraction of measurement date from SNIRF file failed. The date is being set to January 1st, 2000, instead of unknownunk",
+    "Found jitter of 5489.166868% in sample times. Note that MNE-Python does not currently support SNIRF files with non-unifo"
+   ],
+   "n_ch": 40,
+   "types": {
+    "fnirs_cw_amplitude": 40
+   },
+   "n_fnirs": 40,
+   "sfreq": 7.810574070651644,
+   "n_times": 36941,
+   "sidecar_sfreq": 7.8125,
+   "sfreq_match": true,
+   "events_tsv": null,
+   "annotations": 0,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.2488066405057907
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-01/ses-4/nirs/sub-01_ses-4_task-yoga_nirs.snirf",
+   "warnings": [
+    "Did not find any events.tsv associated with sub-01_ses-4_task-yoga.\n\nThe search strings were:\n/voyager/ceph/groups/sdp19",
+    "Extraction of measurement date from SNIRF file failed. The date is being set to January 1st, 2000, instead of unknownunk",
+    "Found jitter of 392022.139437% in sample times. Note that MNE-Python does not currently support SNIRF files with non-uni"
+   ],
+   "n_ch": 40,
+   "types": {
+    "fnirs_cw_amplitude": 40
+   },
+   "n_fnirs": 40,
+   "sfreq": 7.7910719842280605,
+   "n_times": 31556,
+   "sidecar_sfreq": 7.8125,
+   "sfreq_match": true,
+   "events_tsv": null,
+   "annotations": 0,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.2691073566675186
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-01/ses-5/nirs/sub-01_ses-5_task-yoga_nirs.snirf",
+   "warnings": [
+    "Did not find any events.tsv associated with sub-01_ses-5_task-yoga.\n\nThe search strings were:\n/voyager/ceph/groups/sdp19",
+    "Extraction of measurement date from SNIRF file failed. The date is being set to January 1st, 2000, instead of unknownunk",
+    "Found jitter of 154245.112676% in sample times. Note that MNE-Python does not currently support SNIRF files with non-uni"
+   ],
+   "n_ch": 40,
+   "types": {
+    "fnirs_cw_amplitude": 40
+   },
+   "n_fnirs": 40,
+   "sfreq": 7.802125382999774,
+   "n_times": 29465,
+   "sidecar_sfreq": 7.8125,
+   "sfreq_match": true,
+   "events_tsv": null,
+   "annotations": 0,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.19018526375293732
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-01/ses-6/nirs/sub-01_ses-6_task-yoga_nirs.snirf",
+   "warnings": [
+    "Did not find any events.tsv associated with sub-01_ses-6_task-yoga.\n\nThe search strings were:\n/voyager/ceph/groups/sdp19",
+    "Extraction of measurement date from SNIRF file failed. The date is being set to January 1st, 2000, instead of unknownunk"
+   ],
+   "n_ch": 40,
+   "types": {
+    "fnirs_cw_amplitude": 40
+   },
+   "n_fnirs": 40,
+   "sfreq": 7.812499999999999,
+   "n_times": 30063,
+   "sidecar_sfreq": 7.8125,
+   "sfreq_match": true,
+   "events_tsv": null,
+   "annotations": 0,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.18822036683559418
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-01/ses-7/nirs/sub-01_ses-7_task-yoga_nirs.snirf",
+   "warnings": [
+    "Did not find any events.tsv associated with sub-01_ses-7_task-yoga.\n\nThe search strings were:\n/voyager/ceph/groups/sdp19",
+    "Extraction of measurement date from SNIRF file failed. The date is being set to January 1st, 2000, instead of unknownunk",
+    "Found jitter of 2595.807209% in sample times. Note that MNE-Python does not currently support SNIRF files with non-unifo"
+   ],
+   "n_ch": 40,
+   "types": {
+    "fnirs_cw_amplitude": 40
+   },
+   "n_fnirs": 40,
+   "sfreq": 7.811198654833091,
+   "n_times": 30828,
+   "sidecar_sfreq": 7.8125,
+   "sfreq_match": true,
+   "events_tsv": null,
+   "annotations": 0,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.22504030168056488
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  }
+ ],
+ "n_bad": 0,
+ "types_total": {
+  "fnirs_cw_amplitude": 280
+ },
+ "sfreqs": [
+  7.7734106689151865,
+  7.7910719842280605,
+  7.802125382999774,
+  7.810574070651644,
+  7.811198654833091,
+  7.812499999999999,
+  7.8125
+ ],
+ "annotations_total": 0,
+ "verdict": "LOAD_OK",
+ "seconds": 3.7
+}

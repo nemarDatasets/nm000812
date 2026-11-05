@@ -1,0 +1,9 @@
+Paper: Real-World fNIRS Brain Activity Measurements during Ashtanga Vinyasa Yoga
+DOI: https://doi.org/10.3390/brainsci11060742
+Journal / year: Brain Sciences 2021
+File: 10.3390_brainsci11060742.pdf (sha256 c05e34e77392a18f63301d0bc10b31577d69bc6c79edb3542fd0bb097daad4d1, 13584755 bytes)
+Downloaded from: https://pmc-oa-opendata.s3.amazonaws.com/PMC8229690.1/PMC8229690.1.pdf (final URL https://pmc-oa-opendata.s3.amazonaws.com/PMC8229690.1/PMC8229690.1.pdf)
+Version: publishedVersion (PMC)
+Licence: CC-BY (https://creativecommons.org/licenses/by/4.0/); redistribution allowed.
+Source of the licence statement: NCBI PMC Article Datasets on AWS, metadata s3://pmc-oa-opendata/PMC8229690.1/PMC8229690.1.json field "license_code" = 'CC BY' (is_pmc_openaccess true); retrieved 2026-11-05T11:31:06Z.
+The PDF is included unchanged. Please cite the paper; the licence terms above apply to this file.

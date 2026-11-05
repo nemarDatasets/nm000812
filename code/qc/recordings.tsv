@@ -1,0 +1,8 @@
+file	subject	n_channels	layout_sig	sci_median	cardiac_frac_median	pct_channels_flat_gt50	pct_channels_nan_gt50	pct_channels_saturated_gt5	log10_median_sd	z_sci_median	z_cardiac_frac_median	z_log10_median_sd
+sub-01/ses-1/nirs/sub-01_ses-1_task-yoga_nirs.snirf	01	40	1bf6e9df7a84	0.985004	0.0014155	0.0	0.0	0.0	-1.37904	0.05	-0.11	0.0
+sub-01/ses-2/nirs/sub-01_ses-2_task-yoga_nirs.snirf	01	40	1bf6e9df7a84	0.983771	0.00349604	0.0	0.0	0.0	-1.35915	0.03	0.09	0.13
+sub-01/ses-3/nirs/sub-01_ses-3_task-yoga_nirs.snirf	01	40	1bf6e9df7a84	0.979239	0.00255956	0.0	0.0	0.0	-1.26614	-0.07	0.0	0.75
+sub-01/ses-4/nirs/sub-01_ses-4_task-yoga_nirs.snirf	01	40	1bf6e9df7a84	0.978213	0.00304341	0.0	0.0	0.0	-1.20702	-0.09	0.05	1.15
+sub-01/ses-5/nirs/sub-01_ses-5_task-yoga_nirs.snirf	01	40	1bf6e9df7a84	0.980474	0.00246513	0.0	0.0	0.0	-1.45936	-0.04	-0.01	-0.54
+sub-01/ses-6/nirs/sub-01_ses-6_task-yoga_nirs.snirf	01	40	1bf6e9df7a84	0.982506	0.00259527	0.0	0.0	0.0	-1.50049	0.0	0.0	-0.81
+sub-01/ses-7/nirs/sub-01_ses-7_task-yoga_nirs.snirf	01	40	1bf6e9df7a84	0.983235	0.00240989	0.0	0.0	0.0	-1.39035	0.01	-0.01	-0.08

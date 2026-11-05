@@ -1,3 +1,11 @@
+1.0.2
+  - sourcedata/ added: the original release files exactly as downloaded (1 files, 8,631 bytes; 7 left out by the privacy screen), with sha256/md5 manifest, repository checksum checks, licence and retrieval notes (sourcedata/README).
+  - code/ added: converter snapshot 9f43008597, dataset config, census inputs, run.sh, gate/QC scripts, review and gate reports.
+  - sourcedata/paper/ added: open-access PDF of the paper (licence CC-BY, see paper/LICENSE.txt).
+  - code/qc/ added: unit check OK; channel layout CONSISTENT, 0 outlier recordings.
+  - code/processing/ added: config.py (MNE-BIDS-Pipeline-style settings for this dataset) and fnirs_pipeline.py: one command (`python code/processing/fnirs_pipeline.py --config code/processing/config.py`) runs optical density, scalp-coupling index, TDDR, Beer-Lambert law, band-pass, epochs and evoked responses into derivatives/.
+  - Name changed to "Real-world fNIRS during Ashtanga Vinyasa yoga (Dybvik and Steinert 2021)" (was "The Ashtanga Vinyasa Yoga Data Set (fNIRS)").
+
 1.0.1 2026-11-05
   - Data correction: the first conversion dropped every sample row in which any channel held NaN (table reader option
     keep_filled_rows). Five of the seven recordings lost samples (sub-01 ses-2, ses-3, ses-4, ses-5, ses-7). The SNIRF files now

@@ -1,0 +1,45 @@
+{
+ "id": "osf_f8sq3",
+ "cid": "osf:f8sq3",
+ "validator": {
+  "rc": 0,
+  "errors": 0,
+  "warnings": 197,
+  "codes": {
+   "warning:SIDECAR_KEY_RECOMMENDED": 126,
+   "warning:JSON_KEY_RECOMMENDED": 64,
+   "warning:EVENTS_TSV_MISSING": 7
+  },
+  "schema": "1.2.7",
+  "validator": null
+ },
+ "roundtrip": {
+  "n": 7,
+  "ok": 7,
+  "data_exact": 7,
+  "n_times_ok": 7,
+  "time_equal": 7,
+  "mne_ok": 7
+ },
+ "events": {
+  "expected": 0,
+  "tsv": 0,
+  "src_stim_rows": 0,
+  "duplicate_rows": 0,
+  "placeholder_rows": 0,
+  "from_source_events_tsv": 0
+ },
+ "warnings": [],
+ "privacy": {
+  "n_files": 40,
+  "findings": 0,
+  "kinds": {},
+  "tokens_checked": 0
+ },
+ "files": 40,
+ "bytes": 70219096,
+ "subjects": 1,
+ "hours": 7.989,
+ "verdict": "GATE_OK",
+ "reasons": []
+}

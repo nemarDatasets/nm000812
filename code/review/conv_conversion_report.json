@@ -1,0 +1,327 @@
+{
+  "id": "osf_f8sq3",
+  "cid": "osf:f8sq3",
+  "format": "table",
+  "formats_seen": {
+    "table": 7,
+    "duplicates_by_fingerprint": 0
+  },
+  "n_selected": 7,
+  "recordings": [
+    {
+      "bids": "sub-01/ses-1/nirs/sub-01_ses-1_task-yoga_nirs.snirf",
+      "format": "table",
+      "n_times_src": 23673,
+      "n_times_out": 23673,
+      "n_ch_src": 40,
+      "n_ch_out": 40,
+      "n_times_ok": true,
+      "n_ch_ok": true,
+      "time_equal": true,
+      "data_exact": true,
+      "data_max_abs_diff": 0.0,
+      "data_close": true,
+      "fs_src": 7.812499999997391,
+      "fs_out": 7.812499999997391,
+      "fs_ok": true,
+      "channels_equal": true,
+      "events_src": 0,
+      "events_out": 0,
+      "ok": true,
+      "mne_ok": true,
+      "mne_n_times": 23673,
+      "mne_n_ch": 40,
+      "notes": [
+        "source/detector indices from the column names",
+        "merged multi-stream export: only rows with the fNIRS signal columns filled are kept (rows of other streams dropped); time relative to the first kept row"
+      ],
+      "events_stats": {
+        "raw_rows": 0,
+        "placeholder_rows": 0,
+        "duplicate_rows": 0
+      },
+      "events_from": "reader_stim",
+      "events_expected": 0,
+      "events_tsv": 0,
+      "fs": 7.8125,
+      "duration_s": 3030.14,
+      "pos_dim": 0,
+      "n_channels": 40,
+      "types": {
+        "NIRSCWAMPLITUDE": 40
+      }
+    },
+    {
+      "bids": "sub-01/ses-2/nirs/sub-01_ses-2_task-yoga_nirs.snirf",
+      "format": "table",
+      "n_times_src": 29017,
+      "n_times_out": 29017,
+      "n_ch_src": 40,
+      "n_ch_out": 40,
+      "n_times_ok": true,
+      "n_ch_ok": true,
+      "time_equal": true,
+      "data_exact": true,
+      "data_max_abs_diff": 0.0,
+      "data_close": true,
+      "fs_src": 7.812499999999126,
+      "fs_out": 7.812499999999126,
+      "fs_ok": true,
+      "channels_equal": true,
+      "events_src": 0,
+      "events_out": 0,
+      "ok": true,
+      "mne_ok": true,
+      "mne_n_times": 29017,
+      "mne_n_ch": 40,
+      "notes": [
+        "source/detector indices from the column names",
+        "merged multi-stream export: only rows with the fNIRS signal columns filled are kept (rows of other streams dropped); time relative to the first kept row"
+      ],
+      "events_stats": {
+        "raw_rows": 0,
+        "placeholder_rows": 0,
+        "duplicate_rows": 0
+      },
+      "events_from": "reader_stim",
+      "events_expected": 0,
+      "events_tsv": 0,
+      "fs": 7.8125,
+      "duration_s": 4585.86,
+      "pos_dim": 0,
+      "n_channels": 40,
+      "types": {
+        "NIRSCWAMPLITUDE": 40
+      }
+    },
+    {
+      "bids": "sub-01/ses-3/nirs/sub-01_ses-3_task-yoga_nirs.snirf",
+      "format": "table",
+      "n_times_src": 36941,
+      "n_times_out": 36941,
+      "n_ch_src": 40,
+      "n_ch_out": 40,
+      "n_times_ok": true,
+      "n_ch_ok": true,
+      "time_equal": true,
+      "data_exact": true,
+      "data_max_abs_diff": 0.0,
+      "data_close": true,
+      "fs_src": 7.81250000000433,
+      "fs_out": 7.81250000000433,
+      "fs_ok": true,
+      "channels_equal": true,
+      "events_src": 0,
+      "events_out": 0,
+      "ok": true,
+      "mne_ok": true,
+      "mne_n_times": 36941,
+      "mne_n_ch": 40,
+      "notes": [
+        "source/detector indices from the column names",
+        "merged multi-stream export: only rows with the fNIRS signal columns filled are kept (rows of other streams dropped); time relative to the first kept row"
+      ],
+      "events_stats": {
+        "raw_rows": 0,
+        "placeholder_rows": 0,
+        "duplicate_rows": 0
+      },
+      "events_from": "reader_stim",
+      "events_expected": 0,
+      "events_tsv": 0,
+      "fs": 7.8125,
+      "duration_s": 4736.64,
+      "pos_dim": 0,
+      "n_channels": 40,
+      "types": {
+        "NIRSCWAMPLITUDE": 40
+      }
+    },
+    {
+      "bids": "sub-01/ses-4/nirs/sub-01_ses-4_task-yoga_nirs.snirf",
+      "format": "table",
+      "n_times_src": 31556,
+      "n_times_out": 31556,
+      "n_ch_src": 40,
+      "n_ch_out": 40,
+      "n_times_ok": true,
+      "n_ch_ok": true,
+      "time_equal": true,
+      "data_exact": true,
+      "data_max_abs_diff": 0.0,
+      "data_close": true,
+      "fs_src": 7.81250000000433,
+      "fs_out": 7.81250000000433,
+      "fs_ok": true,
+      "channels_equal": true,
+      "events_src": 0,
+      "events_out": 0,
+      "ok": true,
+      "mne_ok": true,
+      "mne_n_times": 31556,
+      "mne_n_ch": 40,
+      "notes": [
+        "source/detector indices from the column names",
+        "merged multi-stream export: only rows with the fNIRS signal columns filled are kept (rows of other streams dropped); time relative to the first kept row"
+      ],
+      "events_stats": {
+        "raw_rows": 0,
+        "placeholder_rows": 0,
+        "duplicate_rows": 0
+      },
+      "events_from": "reader_stim",
+      "events_expected": 0,
+      "events_tsv": 0,
+      "fs": 7.8125,
+      "duration_s": 4624.64,
+      "pos_dim": 0,
+      "n_channels": 40,
+      "types": {
+        "NIRSCWAMPLITUDE": 40
+      }
+    },
+    {
+      "bids": "sub-01/ses-5/nirs/sub-01_ses-5_task-yoga_nirs.snirf",
+      "format": "table",
+      "n_times_src": 29465,
+      "n_times_out": 29465,
+      "n_ch_src": 40,
+      "n_ch_out": 40,
+      "n_times_ok": true,
+      "n_ch_ok": true,
+      "time_equal": true,
+      "data_exact": true,
+      "data_max_abs_diff": 0.0,
+      "data_close": true,
+      "fs_src": 7.812499999997391,
+      "fs_out": 7.812499999997391,
+      "fs_ok": true,
+      "channels_equal": true,
+      "events_src": 0,
+      "events_out": 0,
+      "ok": true,
+      "mne_ok": true,
+      "mne_n_times": 29465,
+      "mne_n_ch": 40,
+      "notes": [
+        "source/detector indices from the column names",
+        "merged multi-stream export: only rows with the fNIRS signal columns filled are kept (rows of other streams dropped); time relative to the first kept row"
+      ],
+      "events_stats": {
+        "raw_rows": 0,
+        "placeholder_rows": 0,
+        "duplicate_rows": 0
+      },
+      "events_from": "reader_stim",
+      "events_expected": 0,
+      "events_tsv": 0,
+      "fs": 7.8125,
+      "duration_s": 3985.15,
+      "pos_dim": 0,
+      "n_channels": 40,
+      "types": {
+        "NIRSCWAMPLITUDE": 40
+      }
+    },
+    {
+      "bids": "sub-01/ses-6/nirs/sub-01_ses-6_task-yoga_nirs.snirf",
+      "format": "table",
+      "n_times_src": 30063,
+      "n_times_out": 30063,
+      "n_ch_src": 40,
+      "n_ch_out": 40,
+      "n_times_ok": true,
+      "n_ch_ok": true,
+      "time_equal": true,
+      "data_exact": true,
+      "data_max_abs_diff": 0.0,
+      "data_close": true,
+      "fs_src": 7.812499999997391,
+      "fs_out": 7.812499999997391,
+      "fs_ok": true,
+      "channels_equal": true,
+      "events_src": 0,
+      "events_out": 0,
+      "ok": true,
+      "mne_ok": true,
+      "mne_n_times": 30063,
+      "mne_n_ch": 40,
+      "notes": [
+        "source/detector indices from the column names",
+        "merged multi-stream export: only rows with the fNIRS signal columns filled are kept (rows of other streams dropped); time relative to the first kept row"
+      ],
+      "events_stats": {
+        "raw_rows": 0,
+        "placeholder_rows": 0,
+        "duplicate_rows": 0
+      },
+      "events_from": "reader_stim",
+      "events_expected": 0,
+      "events_tsv": 0,
+      "fs": 7.8125,
+      "duration_s": 3848.06,
+      "pos_dim": 0,
+      "n_channels": 40,
+      "types": {
+        "NIRSCWAMPLITUDE": 40
+      }
+    },
+    {
+      "bids": "sub-01/ses-7/nirs/sub-01_ses-7_task-yoga_nirs.snirf",
+      "format": "table",
+      "n_times_src": 30828,
+      "n_times_out": 30828,
+      "n_ch_src": 40,
+      "n_ch_out": 40,
+      "n_times_ok": true,
+      "n_ch_ok": true,
+      "time_equal": true,
+      "data_exact": true,
+      "data_max_abs_diff": 0.0,
+      "data_close": true,
+      "fs_src": 7.812499999997391,
+      "fs_out": 7.812499999997391,
+      "fs_ok": true,
+      "channels_equal": true,
+      "events_src": 0,
+      "events_out": 0,
+      "ok": true,
+      "mne_ok": true,
+      "mne_n_times": 30828,
+      "mne_n_ch": 40,
+      "notes": [
+        "source/detector indices from the column names",
+        "merged multi-stream export: only rows with the fNIRS signal columns filled are kept (rows of other streams dropped); time relative to the first kept row"
+      ],
+      "events_stats": {
+        "raw_rows": 0,
+        "placeholder_rows": 0,
+        "duplicate_rows": 0
+      },
+      "events_from": "reader_stim",
+      "events_expected": 0,
+      "events_tsv": 0,
+      "fs": 7.8125,
+      "duration_s": 3949.95,
+      "pos_dim": 0,
+      "n_channels": 40,
+      "types": {
+        "NIRSCWAMPLITUDE": 40
+      }
+    }
+  ],
+  "errors": [],
+  "subject_rules": {
+    "config": 7
+  },
+  "subjects": 1,
+  "subjects_census": "unknown",
+  "subjects_expected": null,
+  "hours": 7.989,
+  "n_ok": 7,
+  "n_fail": 0,
+  "n_source_unusable": 0,
+  "allow_failures": false,
+  "rt_all": true,
+  "seconds": 48.0
+}
