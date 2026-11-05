@@ -1,0 +1,77 @@
+{
+  "version": "2.0",
+  "pipeline_stage": "validated",
+  "authors": {
+    "Dybvik, Henrikke": {
+      "orcid": "0000-0003-1076-9684"
+    },
+    "Steinert, Martin": {
+      "orcid": "0000-0002-8366-0201"
+    }
+  },
+  "related_identifiers": [
+    {
+      "identifier": "10.17605/osf.io/f8sq3",
+      "identifier_type": "DOI",
+      "relation_type": "IsDerivedFrom"
+    },
+    {
+      "identifier": "10.3390/brainsci11060742",
+      "identifier_type": "DOI",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://github.com/nemarDatasets/nm000812",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://nemar.org/dataset/nm000812",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    }
+  ],
+  "title": "The Ashtanga Vinyasa Yoga Data Set (fNIRS)",
+  "license": "CC-BY-4.0",
+  "dataset_type": "raw",
+  "resource_type_general": "Dataset",
+  "modalities": [
+    "nirs"
+  ],
+  "resource_type_specific": "fNIRS Dataset",
+  "sizes": [
+    "66.94 MB (8 files)"
+  ],
+  "formats": [
+    ".json",
+    ".snirf",
+    ".tsv"
+  ],
+  "description": "A single-participant fNIRS dataset recorded during seven real-world Ashtanga Vinyasa yoga sessions performed in the participant's own apartment between April and September 2020. Continuous-wave fNIRS data (760/850 nm, 20 source-detector pairs, about 7.8 Hz) were converted to BIDS-NIRS in SNIRF format, totalling about 8 hours of recordings. The dataset supports study of brain activity during naturalistic physical practice with wearable neuroimaging.",
+  "methods_description": "Wearable NIRx fNIRS (760/850 nm, 20 source-detector pairs) recorded via iMotions 8.1 during seven yoga sessions, with simultaneous LSL EEG at 250 Hz and Shimmer ECG in one session. Raw light-intensity tables were converted to SNIRF CW amplitude channels without filtering or resampling.",
+  "keywords": [
+    {
+      "term": "fNIRS"
+    },
+    {
+      "term": "Spectroscopy, Near-Infrared",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
+    },
+    {
+      "term": "Yoga",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D015013"
+    },
+    {
+      "term": "real-world neuroimaging"
+    },
+    {
+      "term": "wearable sensors"
+    },
+    {
+      "term": "single-subject study"
+    }
+  ],
+  "source_hash": "97aee43f8b27048fee0ec16b47bb815d8bf3880a82f1937c3beacd3deb84503e"
+}
