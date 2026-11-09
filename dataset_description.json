@@ -26,5 +26,9 @@
       "URL": "https://osf.io/f8sq3"
     }
   ],
-  "HowToAcknowledge": "Please cite the original data release and the associated paper (doi:10.3390/brainsci11060742)."
+  "HowToAcknowledge": "Please cite the original data release and the associated paper (doi:10.3390/brainsci11060742).",
+  "EthicsApprovals": [
+    "The study was conducted in accordance with the Declaration of Helsinki, and approved by the Norwegian Centre for Research Data (NSD) (reference: 124330).",
+    "approved by the Norwegian Centre for Research Data (NSD) (reference: 124330)"
+  ]
 }

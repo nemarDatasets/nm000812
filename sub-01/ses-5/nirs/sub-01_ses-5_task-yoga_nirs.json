@@ -7,5 +7,7 @@
   "RecordingDuration": 3986.3,
   "RecordingType": "continuous",
   "Manufacturer": "NIRx",
-  "ManufacturersModelName": "NIRSport"
+  "ManufacturersModelName": "NIRSport",
+  "CapManufacturer": "EasyCap",
+  "CapManufacturersModelName": "AC-128-X1-C-58"
 }

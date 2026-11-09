@@ -1,0 +1,24 @@
+# Paper/report match of this deposit
+
+- Paper: Henrikke Dybvik (first author) (2021). Real-World fNIRS Brain Activity Measurements during Ashtanga Vinyasa Yoga. Brain Sciences. https://doi.org/10.3390/brainsci11060742
+- Association: confirmed (data statement: OSF record 'The Ashtanga Vinyasa Yoga Data Set' with the same methods README and ethics reference / deposit ReferencesAndLinks https://doi.org/1 [...]; N: single-subject study, seven yoga sessions / deposit 1 sub-* folder, 7 sessions; task: Ashtanga Vinyasa yoga primary series at home / deposit TaskName yoga; device: NIRSport (NIRx), 7.81 Hz, 760/850 nm, 8 sources; 7 detectors listed / deposit NIRSport (NIRx), 7.8125 Hz, 760/850; 8 sources, 7 detectors, 20 pairs; authors: Dybvik H, Steinert M (Brain Sciences) / deposit Authors: Dybvik, Henrikke; Steinert, Martin).
+- Match made by the facts lane against commit 6c7c65c09c70682954656ecad3dbc61fd605a6d7; written into the deposit by the paperenrich writer lane (subagent 9150a19c).
+- Licence of the copy used: CC-BY.
+- Quotes are verbatim from the paper/report; quotes that the privacy screen flags are withheld (source/page kept).
+- Verdicts: agree = same value; fill = stated by the paper/report, missing in the deposit; disagree = different value (the data are kept; see README Known issues).
+
+| fact | deposit value | paper value | verdict | quote | source/page |
+| --- | --- | --- | --- | --- | --- |
+| device.make | NIRx | NIRx | agree | "fNIRS data were sampled at 7.81 Hz by NIRSport (NIRx Medical Technologies, Berlin, Germany)" | doi:10.3390/brainsci11060742, page 4, paragraph 19 |
+| device.model | NIRSport | NIRSport | agree | "fNIRS data were sampled at 7.81 Hz by NIRSport (NIRx Medical Technologies, Berlin, Germany)" | doi:10.3390/brainsci11060742, page 4, paragraph 19 |
+| device.wavelengths_nm | 760, 850 | 760, 850 | agree | "with 8 sources and 8 detectors at two wavelengths (760 and 850 nm)" | doi:10.3390/brainsci11060742, page 4, paragraph 19 |
+| device.sampling_rate_hz | 7.8125 | 7.81 | agree | "fNIRS data were sampled at 7.81 Hz by NIRSport (NIRx Medical Technologies, Berlin, Germany)" | doi:10.3390/brainsci11060742, page 4, paragraph 19 |
+| placement.n_sources | 8 | 8 | agree | "The sources (denoted Sx) were placed as follows: S1 : F3; S2: AF7; S3: AF3; S4: Fz; S5: Fpz; S6: AF4; S7: F4; S8: AF8." | doi:10.3390/brainsci11060742, page 5, paragraph 24 |
+| placement.n_detectors | 7 | 7 | agree (note: the device sentence says '8 sources and 8 detectors' (NIRSport 8x8); the placement list names 7 detectors (D1-D7), as in the files) | "The detectors (denoted Dx) were placed as follows: D1: F5; D2 F1; D3 Fp1; D4 AFz; D5 F2; D6: Fp2; D7: F6." | doi:10.3390/brainsci11060742, page 5, paragraph 20 |
+| placement.system | Other (n/a) | 10-5 | fill | "We used an EASYCAP AC-128-X1-C-58 (EASYCAP GmbH, Herrsching, Germany) with a 128-channel layout following the 10–5 system" | doi:10.3390/brainsci11060742, page 5, paragraph 20 |
+| placement.anchors_10_20 | not stated | F3, AF7, AF3, Fz, Fpz, AF4, F4, AF8, F5, F1, Fp1, AFz, F2, Fp2, F6 | fill (note: every optode site: S1-S8 then D1-D7) | "The sources (denoted Sx) were placed as follows: S1 : F3; S2: AF7; S3: AF3; S4: Fz; S5: Fpz; S6: AF4; S7: F4; S8: AF8. \|\| The detectors (denoted Dx) were placed as follows: D1: F5; D2 F1; D3 Fp1; D4 AFz; D5 F2; D6: Fp2; D7: F6." | doi:10.3390/brainsci11060742, page 5, paragraph 24 |
+| placement.holder | not stated | EASYCAP AC-128-X1-C-58 cap (128-channel 10-5 layout) | fill | "We used an EASYCAP AC-128-X1-C-58 (EASYCAP GmbH, Herrsching, Germany) with a 128-channel layout following the 10–5 system" | doi:10.3390/brainsci11060742, page 5, paragraph 20 |
+| placement.regions | not stated | anterior frontal lobe, left/right/mid dorsolateral prefrontal cortex, left/right/medial frontopolar cortex | fill | "This montage covers the anterior frontal lobe, more specifically anterior regions of the right, left, and mid-dorsolateral PFC (l/r/ mDLPFC), and right, left, and medial FPC (r/l/mFPC)." | doi:10.3390/brainsci11060742, page 5, paragraph 24 |
+| participants.n | 1 | 1 | agree (note: single participant, 7 sessions) | "one participant practiced Ashtanga with a wearable fNIRS in their own apartment for a total of seven times" | doi:10.3390/brainsci11060742, page 2, paragraph 13 |
+| ethics (committee; protocol) | n/a | Norwegian Centre for Research Data (NSD); 124330 | stated | "The study was conducted in accordance with the Declaration of Helsinki, and approved by the Norwegian Centre for Research Data (NSD) (reference: 124330)." "approved by the Norwegian Centre for Research Data (NSD) (reference: 124330)" | doi:10.3390/brainsci11060742, page 12, paragraph 144 |
+| ethics (consent) | n/a | informed consent from all participants | stated | "Informed consent was obtained from all participants involved in the study." | doi:10.3390/brainsci11060742, page 12, paragraph 144 |
