@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Real-world fNIRS during Ashtanga Vinyasa yoga (Dybvik and Steinert 2021)",
-  "description": "Real-world functional near-infrared spectroscopy (fNIRS) recordings from a single participant practicing the Ashtanga Vinyasa yoga primary series at home across seven sessions. Data were acquired with a NIRx NIRSport system (760/850 nm, about 7.81 Hz) over the prefrontal cortex and converted to BIDS-NIRS (SNIRF) as continuous-wave amplitude channels. The dataset supports study of brain activity during whole-body movement in naturalistic settings.",
-  "methods_description": "A single participant performed Ashtanga Vinyasa yoga in their own apartment for seven sessions between April and September 2020. fNIRS was recorded with a NIRx NIRSport (8 sources, 7 detectors, 20 source-detector pairs, 760/850 nm, ~7.81 Hz) placed according to the 10-5 system. Synchronous EEG, ECG and video were collected but not converted.",
+  "description": "Real-world functional near-infrared spectroscopy (fNIRS) recordings from a single participant practicing the Ashtanga Vinyasa yoga primary series at home across seven sessions in 2020. Data were acquired with a wearable NIRx NIRSport system (760/850 nm, 7.8125 Hz, 8 sources, 7 detectors, 20 source-detector pairs) covering prefrontal regions. This copy is converted to BIDS-NIRS (SNIRF) from the public OSF release.",
+  "methods_description": "A single-subject observational study in which one participant practiced Ashtanga yoga in their own apartment seven times between April and September 2020 while wearing a NIRx NIRSport fNIRS system (10-5 placement, prefrontal coverage). Data were exported from iMotions as merged multi-stream CSV files, which also contained EEG and, in one session, ECG. Continuous-wave amplitude signals were converted to SNIRF without filtering or resampling.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -19,6 +19,11 @@
       "term": "fNIRS"
     },
     {
+      "term": "Spectroscopy, Near-Infrared",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
+    },
+    {
       "term": "yoga"
     },
     {
@@ -31,9 +36,7 @@
       "term": "real-world neuroimaging"
     },
     {
-      "term": "Spectroscopy, Near-Infrared",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
+      "term": "single-subject study"
     }
   ],
   "related_identifiers": [
@@ -77,5 +80,14 @@
     ".tsv",
     ".txt"
   ],
-  "source_hash": "d568f28256e2004c090fb7636c2cb8fc3d411fee4b33d3561dab16c274860e35"
+  "funding_references": [
+    {
+      "funder_name": "Norges Teknisk-Naturvitenskapelige Universitet, SO position"
+    },
+    {
+      "funder_name": "Norges Teknisk-Naturvitenskapelige Universitet",
+      "award_title": "SO position"
+    }
+  ],
+  "source_hash": "682a260029b4d3a16801cd9362a1f0942842c8676d00d520ba806f9c4c543aa6"
 }
