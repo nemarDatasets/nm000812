@@ -2,7 +2,7 @@
 
 - Paper: Henrikke Dybvik (first author) (2021). Real-World fNIRS Brain Activity Measurements during Ashtanga Vinyasa Yoga. Brain Sciences. https://doi.org/10.3390/brainsci11060742
 - Association: confirmed (data statement: OSF record 'The Ashtanga Vinyasa Yoga Data Set' with the same methods README and ethics reference / deposit ReferencesAndLinks https://doi.org/1 [...]; N: single-subject study, seven yoga sessions / deposit 1 sub-* folder, 7 sessions; task: Ashtanga Vinyasa yoga primary series at home / deposit TaskName yoga; device: NIRSport (NIRx), 7.81 Hz, 760/850 nm, 8 sources; 7 detectors listed / deposit NIRSport (NIRx), 7.8125 Hz, 760/850; 8 sources, 7 detectors, 20 pairs; authors: Dybvik H, Steinert M (Brain Sciences) / deposit Authors: Dybvik, Henrikke; Steinert, Martin).
-- Match made by the facts lane against commit 6c7c65c09c70682954656ecad3dbc61fd605a6d7; written into the deposit by the paperenrich writer lane (subagent 9150a19c).
+- Checked against commit 6c7c65c09c70 of this dataset.
 - Licence of the copy used: CC-BY.
 - Quotes are verbatim from the paper/report; quotes that the privacy screen flags are withheld (source/page kept).
 - Verdicts: agree = same value; fill = stated by the paper/report, missing in the deposit; disagree = different value (the data are kept; see README Known issues).
