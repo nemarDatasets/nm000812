@@ -1,3 +1,9 @@
+1.0.7
+  - Name changed to "Real-world fNIRS during home practice of Ashtanga Vinyasa yoga in one participant (Dybvik and Steinert 2021)" (was "Real-world fNIRS during Ashtanga Vinyasa yoga (Dybvik and Steinert 2021)"); README title updated to match
+  - code/review/conv_subject_map.tsv moved to sourcedata/subject_map.tsv (participant-code mapping only in sourcedata).
+  - GeneratedBy CodeURL now points to the conversion code kept in this deposit (code/); the previous URL did not resolve
+  - Paper DOI badge added to README (for the EEGDash 'Read paper' link)
+
 1.0.6
   - Paper-match notes: internal tool names removed; no fact, value or verdict changed.
 
