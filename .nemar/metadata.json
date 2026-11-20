@@ -1,9 +1,9 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
-  "title": "Real-world fNIRS during home practice of Ashtanga Vinyasa yoga in one participant (Dybvik and Steinert 2021)",
-  "description": "Wearable fNIRS recordings from a single participant who practiced Ashtanga Vinyasa yoga at home across seven sessions, recorded from April to September 2020. The dataset contains continuous-wave fNIRS amplitude data at 760 and 850 nm (20 source-detector pairs) in BIDS-NIRS/SNIRF format, covering about 8 hours in total. It supports study of real-world prefrontal brain activity during movement-intensive mind-body practice.",
-  "methods_description": "A NIRx NIRSport wearable fNIRS system (8 sources, 7 detectors, 20 pairs, 760/850 nm, about 7.81 Hz) was recorded through iMotions during seven home yoga sessions of the Ashtanga primary series. EEG, ECG and video were recorded in parallel but not converted. Optode placement followed the 10-5 system over the frontal cortex.",
+  "title": "The Ashtanga Vinyasa Yoga Data Set (fNIRS)",
+  "description": "Real-world functional near-infrared spectroscopy (fNIRS) recordings from a single participant during seven home practice sessions of Ashtanga Vinyasa yoga, collected between April and September 2020. Continuous-wave fNIRS (760/850 nm) was recorded with a wearable NIRSport system over the frontal cortex. This copy is converted to BIDS-NIRS (SNIRF) from the public OSF release.",
+  "methods_description": "A single-subject observational study in which one participant practiced Ashtanga yoga in their own apartment seven times while wearing a NIRx NIRSport fNIRS system (8 sources, 7 detectors, 20 source-detector pairs, 760/850 nm, 7.8125 Hz) in an EasyCap with 10-5 placement. Recordings were exported from iMotions as merged multi-stream tables and converted to SNIRF without filtering or resampling.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -19,16 +19,21 @@
       "term": "fNIRS"
     },
     {
-      "term": "Ashtanga Vinyasa yoga"
+      "term": "Spectroscopy, Near-Infrared",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
+    },
+    {
+      "term": "yoga"
+    },
+    {
+      "term": "Ashtanga Vinyasa"
     },
     {
       "term": "real-world neuroimaging"
     },
     {
       "term": "prefrontal cortex"
-    },
-    {
-      "term": "wearable sensors"
     },
     {
       "term": "single-subject study"
@@ -82,7 +87,8 @@
     ".sh",
     ".snirf",
     ".tsv",
-    ".txt"
+    ".txt",
+    ".yml"
   ],
-  "source_hash": "a29195205a085732aa53b1623003212283d64ed4c57da7afdef3dbc2a0206652"
+  "source_hash": "bea518e055cc7d3630309edd5fd0e194e9f863cc56d60712c65f3c757011cf4f"
 }
