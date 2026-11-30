@@ -1,5 +1,5 @@
 {
-  "Name": "The Ashtanga Vinyasa Yoga Data Set (fNIRS)",
+  "Name": "The Ashtanga Vinyasa Yoga Data Set",
   "BIDSVersion": "1.10.0",
   "DatasetType": "raw",
   "License": "CC-BY-4.0",
@@ -34,5 +34,5 @@
   "Funding": [
     "Norges Teknisk-Naturvitenskapelige Universitet, SO position"
   ],
-  "Version": "1.0.12"
+  "Version": "1.0.13"
 }
