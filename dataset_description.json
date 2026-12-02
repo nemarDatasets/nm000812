@@ -28,11 +28,10 @@
   ],
   "HowToAcknowledge": "Please cite the original data release and the associated paper (doi:10.3390/brainsci11060742).",
   "EthicsApprovals": [
-    "The study was conducted in accordance with the Declaration of Helsinki, and approved by the Norwegian Centre for Research Data (NSD) (reference: 124330).",
-    "approved by the Norwegian Centre for Research Data (NSD) (reference: 124330)"
+    "The study was conducted in accordance with the Declaration of Helsinki, and approved by the Norwegian Centre for Research Data (NSD) (reference: 124330)."
   ],
   "Funding": [
     "Norges Teknisk-Naturvitenskapelige Universitet, SO position"
   ],
-  "Version": "1.0.15"
+  "Version": "1.0.16"
 }
