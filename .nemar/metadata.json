@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "The Ashtanga Vinyasa Yoga Data Set",
-  "description": "A single-participant fNIRS dataset recorded during real-world home practice of Ashtanga Vinyasa yoga, comprising seven sessions (about 8 hours in total) collected between April and September 2020. Continuous-wave fNIRS data (760/850 nm, 7.8125 Hz) were acquired with a wearable NIRx NIRSport system and converted to BIDS-NIRS (SNIRF). The dataset supports study of brain activity during naturalistic, whole-body movement practice.",
-  "methods_description": "One participant practiced Ashtanga Vinyasa yoga in their own apartment seven times while wearing a NIRx NIRSport fNIRS system (760/850 nm, 8 sources, 7 detectors, 20 source-detector pairs, 7.8125 Hz). Data were exported from iMotions as merged multi-stream files and converted to SNIRF without filtering, resampling or rescaling.",
+  "description": "A single-participant, real-world functional near-infrared spectroscopy (fNIRS) dataset recorded during home practice of Ashtanga Vinyasa yoga. It comprises seven yoga sessions (about 8 hours in total) recorded between April and September 2020 with a wearable NIRx NIRSport system. The data are provided in BIDS-NIRS format (SNIRF) as continuous-wave amplitude channels at 760 and 850 nm.",
+  "methods_description": "One participant practiced the Ashtanga Vinyasa primary series in their own apartment seven times while wearing a NIRx NIRSport fNIRS system (760/850 nm, 8 sources, 7 detectors, 20 source-detector pairs, 7.8125 Hz sampling). Data were exported from iMotions as merged multi-stream files and converted to SNIRF without filtering or resampling. Simultaneous EEG, ECG and video were recorded but are not included in the conversion.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -28,7 +28,7 @@
       "term": "real-world neuroimaging"
     },
     {
-      "term": "single-subject study"
+      "term": "wearable sensors"
     },
     {
       "term": "Spectroscopy, Near-Infrared",
@@ -85,5 +85,5 @@
     ".txt",
     ".yml"
   ],
-  "source_hash": "8b83e218135416acdd0cc76c97b914c8cbd91312f6aea56ffe239d5f0808fafb"
+  "source_hash": "7647424992d3dc106ac2302c95dc3675ed6b7e41ff3e16cfde4832e2d8e8cc8e"
 }
