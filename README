@@ -6,6 +6,11 @@ Real-world fNIRS during home practice of Ashtanga Vinyasa yoga in one participan
 
 NEMAR copy of a public fNIRS data release, converted to BIDS-NIRS (BIDS 1.10, SNIRF). Please cite the original release.
 
+
+## Citation and contact
+
+Dybvik, Henrikke, Steinert, Martin. "The Ashtanga Vinyasa Yoga Data Set". https://osf.io/f8sq3. This deposit is a signal-identical BIDS conversion of that release.
+
 ## Source
 
 - Repository: osf (osf:f8sq3)
@@ -15,6 +20,17 @@ NEMAR copy of a public fNIRS data release, converted to BIDS-NIRS (BIDS 1.10, SN
 - Publication year: 2023
 - Licence stated by the source: CC-BY-4.0 (https://creativecommons.org/licenses/by/4.0/legalcode)
 - Associated paper: doi:10.3390/brainsci11060742 (Real-World fNIRS Brain Activity Measurements during Ashtanga Vinyasa Yoga) [dataset config (reviewed)]
+
+
+## Licence and ethics status (2026-12-01)
+
+- Licence recorded for this deposit: CC-BY-4.0. Where the source record states no licence, reuse only under the source record's terms until the authors confirm a licence (not yet confirmed for this deposit).
+- Ethics approvals recorded in dataset_description.json: The study was conducted in accordance with the Declaration of Helsinki, and approved by the Norwegian Centre for Research Data (NSD) (reference: 124330).; approved by the Norwegian Centre for Research Data (NSD) (reference: 124330).
+
+
+## At a glance
+
+- 1 participant(s); 7 SNIRF recording(s); task(s): yoga; device (sidecar): NIRx NIRSport; sampling 7.8125 Hz (conversion is signal-identical; details in Conversion below).
 
 ## Contents of this copy
 
@@ -61,14 +77,12 @@ NEMAR copy of a public fNIRS data release, converted to BIDS-NIRS (BIDS 1.10, SN
 - code/: the conversion code and inputs used for this copy, run.sh to reproduce it from sourcedata/, review and gate reports.
 - code/processing/: one-command fNIRS processing (`python code/processing/fnirs_pipeline.py --config code/processing/config.py`), see code/processing/README.
 - code/qc/: unit check OK; channel layout CONSISTENT, 0 outlier recordings.
-- sourcedata/paper/10.3390_brainsci11060742.pdf: open-access PDF of the paper (CC-BY).
 
 ## Paper and verification
 
 - Paper: Henrikke Dybvik (first author) (2021). Real-World fNIRS Brain Activity Measurements during Ashtanga Vinyasa Yoga. Brain Sciences. https://doi.org/10.3390/brainsci11060742
 - Association with this dataset: confirmed (data statement: OSF record 'The Ashtanga Vinyasa Yoga Data Set' with the same methods README and ethics reference / deposit ReferencesAndLinks https://doi.org/1 [...]; N: single-subject study, seven yoga sessions / deposit 1 sub-* folder, 7 sessions; task: Ashtanga Vinyasa yoga primary series at home / deposit TaskName yoga; device: NIRSport (NIRx), 7.81 Hz, 760/850 nm, 8 sources; 7 detectors listed / deposit NIRSport (NIRx), 7.8125 Hz, 760/850; 8 sources, 7 detectors, 20 pairs; authors: Dybvik H, Steinert M (Brain Sciences) / deposit Authors: Dybvik, Henrikke; Steinert, Martin).
 - Checked against this deposit at commit 6c7c65c09c70 (match in code/paper_match/match.json; every fact with deposit value, paper value, verdict, quote and source/page in code/paper_match/MATCH.md).
-- Copy in this deposit: sourcedata/paper/10.3390_brainsci11060742.pdf, sourcedata/paper/10.3390_brainsci11060742.txt (CC-BY; see sourcedata/paper/LICENSE.txt).
 - Agrees (7): device.make (NIRx); device.model (NIRSport); device.wavelengths_nm (760, 850); device.sampling_rate_hz (7.81); placement.n_sources (8); placement.n_detectors (7); participants.n (1).
 - Filled in from the paper (3): CapManufacturer = EasyCap in *_nirs.json (7 files) (doi:10.3390/brainsci11060742, page 5, paragraph 20); CapManufacturersModelName = AC-128-X1-C-58 in *_nirs.json (7 files) (doi:10.3390/brainsci11060742, page 5, paragraph 20); EthicsApprovals = The study was conducted in accordance with the Declaration of Helsinki, and approved by the Norwegian Centre for Researc [...] in dataset_description.json (doi:10.3390/brainsci11060742, page 12, paragraph 144).
 - Stated by the paper, not in the BIDS metadata of this deposit (documented in MATCH.md, not written into data or participant files) (3): placement.system (10-5); placement.anchors_10_20 (F3, AF7, AF3, Fz, Fpz, AF4, F4, AF8, F5, F1, Fp1, AFz, F2, Fp2, F6); placement.regions (anterior frontal lobe, left/right/mid dorsolateral prefrontal cortex, left/right [...]).
