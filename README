@@ -9,7 +9,7 @@ NEMAR copy of a public fNIRS data release, converted to BIDS-NIRS (BIDS 1.10, SN
 
 ## Citation and contact
 
-Dybvik, Henrikke, Steinert, Martin. "The Ashtanga Vinyasa Yoga Data Set". https://osf.io/f8sq3. This deposit is a signal-identical BIDS conversion of that release.
+Dybvik, Henrikke, Steinert, Martin. "The Ashtanga Vinyasa Yoga Data Set". https://osf.io/f8sq3. This deposit is a converted from upstream recordings BIDS conversion of that release.
 
 ## Source
 
@@ -30,7 +30,7 @@ Dybvik, Henrikke, Steinert, Martin. "The Ashtanga Vinyasa Yoga Data Set". https:
 
 ## At a glance
 
-- 1 participant(s); 7 SNIRF recording(s); task(s): yoga; device (sidecar): NIRx NIRSport; sampling 7.8125 Hz (conversion is signal-identical; details in Conversion below).
+- 1 participant(s); 7 SNIRF recording(s); task(s): yoga; device (sidecar): NIRx NIRSport; sampling 7.8125 Hz (conversion is converted from upstream recordings; details in Conversion below).
 
 ## Contents of this copy
 

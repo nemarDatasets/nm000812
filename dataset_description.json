@@ -23,7 +23,8 @@
   "SourceDatasets": [
     {
       "DOI": "10.17605/osf.io/f8sq3",
-      "URL": "https://osf.io/f8sq3"
+      "URL": "https://osf.io/f8sq3",
+      "Version": "1"
     }
   ],
   "HowToAcknowledge": "Please cite the original data release and the associated paper (doi:10.3390/brainsci11060742).",
