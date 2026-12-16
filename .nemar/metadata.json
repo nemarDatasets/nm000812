@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "The Ashtanga Vinyasa Yoga Data Set",
-  "description": "A single-participant, real-world functional near-infrared spectroscopy (fNIRS) dataset recorded during home practice of Ashtanga Vinyasa yoga. It comprises seven yoga sessions (about 8 hours in total) recorded between April and September 2020 with a wearable NIRx NIRSport system. The data are provided in BIDS-NIRS format (SNIRF) as continuous-wave amplitude channels at 760 and 850 nm.",
-  "methods_description": "One participant practiced the Ashtanga Vinyasa primary series in their own apartment seven times while wearing a NIRx NIRSport fNIRS system (760/850 nm, 8 sources, 7 detectors, 20 source-detector pairs, 7.8125 Hz sampling). Data were exported from iMotions as merged multi-stream files and converted to SNIRF without filtering or resampling. Simultaneous EEG, ECG and video were recorded but are not included in the conversion.",
+  "description": "This dataset contains real-world functional near-infrared spectroscopy (fNIRS) recordings from a single participant practicing Ashtanga Vinyasa yoga at home across seven sessions in 2020. Continuous-wave amplitude data at 760 and 850 nm were acquired with a wearable NIRx NIRSport system. It is a BIDS-NIRS (SNIRF) conversion of a public OSF release, intended to support study of brain activity during whole-body movement in naturalistic settings.",
+  "methods_description": "A single-subject observational study in which one participant practiced Ashtanga Vinyasa yoga in their own apartment seven times between April and September 2020. Brain activity was recorded with a NIRx NIRSport fNIRS system (8 sources, 7 detectors, 20 source-detector pairs, 760/850 nm, 7.8125 Hz) using an EasyCap, and the data were exported via iMotions.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -28,12 +28,12 @@
       "term": "real-world neuroimaging"
     },
     {
-      "term": "wearable sensors"
-    },
-    {
       "term": "Spectroscopy, Near-Infrared",
       "subject_scheme": "MeSH",
       "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
+    },
+    {
+      "term": "SNIRF"
     }
   ],
   "related_identifiers": [
@@ -76,6 +76,7 @@
     "205 MB (22 files)"
   ],
   "formats": [
+    ".html",
     ".json",
     ".md",
     ".py",
@@ -85,5 +86,5 @@
     ".txt",
     ".yml"
   ],
-  "source_hash": "7647424992d3dc106ac2302c95dc3675ed6b7e41ff3e16cfde4832e2d8e8cc8e"
+  "source_hash": "e15eae5db21ec7c5632e2717dc7fa217070240dada2deafbda8ae34ecf743280"
 }
