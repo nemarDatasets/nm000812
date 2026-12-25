@@ -1,4 +1,5 @@
 1.0.16 2026-12-02
+  - 2026-12-25 NEMAR admin edit: removed sourcedata/ (original source files); no recording, channel or event file changed.
   - README and sourcedata/README: updated inventory so the removed paper PDF is no longer listed as included, cited article DOI 10.3390/brainsci11060742, updated version labels to 1.0.16, removed private-copy and no-licence boilerplate, and updated code/README and code/qc/README to match removed QC PNG plots.
   - dataset_description.json: deduplicated EthicsApprovals and set Version to 1.0.16 (was 1.0.15).
 
