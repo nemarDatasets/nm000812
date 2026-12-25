@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "The Ashtanga Vinyasa Yoga Data Set",
-  "description": "This dataset contains real-world functional near-infrared spectroscopy (fNIRS) recordings from a single participant practicing Ashtanga Vinyasa yoga at home across seven sessions in 2020. Continuous-wave amplitude data at 760 and 850 nm were acquired with a wearable NIRx NIRSport system. It is a BIDS-NIRS (SNIRF) conversion of a public OSF release, intended to support study of brain activity during whole-body movement in naturalistic settings.",
-  "methods_description": "A single-subject observational study in which one participant practiced Ashtanga Vinyasa yoga in their own apartment seven times between April and September 2020. Brain activity was recorded with a NIRx NIRSport fNIRS system (8 sources, 7 detectors, 20 source-detector pairs, 760/850 nm, 7.8125 Hz) using an EasyCap, and the data were exported via iMotions.",
+  "description": "Real-world functional near-infrared spectroscopy (fNIRS) recordings collected during home practice of Ashtanga Vinyasa yoga. The dataset contains seven sessions from a single participant, recorded between April and September 2020 with a wearable NIRx NIRSport system. This copy converts the continuous-wave amplitude data to BIDS-NIRS (SNIRF format).",
+  "methods_description": "A single-subject observational study in which one participant practiced Ashtanga Vinyasa yoga in their own apartment seven times while wearing a NIRx NIRSport fNIRS system (760/850 nm, 7.8125 Hz, 8 sources, 7 detectors, 20 source-detector pairs). Data were exported from iMotions as merged multi-stream files, and the fNIRS signal tables were converted to SNIRF without filtering or resampling.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -25,15 +25,16 @@
       "term": "Ashtanga Vinyasa"
     },
     {
-      "term": "real-world neuroimaging"
+      "term": "real-world brain imaging"
     },
     {
       "term": "Spectroscopy, Near-Infrared",
       "subject_scheme": "MeSH",
+      "scheme_uri": "https://id.nlm.nih.gov/mesh/",
       "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
     },
     {
-      "term": "SNIRF"
+      "term": "single-subject study"
     }
   ],
   "related_identifiers": [
@@ -86,5 +87,5 @@
     ".txt",
     ".yml"
   ],
-  "source_hash": "e15eae5db21ec7c5632e2717dc7fa217070240dada2deafbda8ae34ecf743280"
+  "source_hash": "ae48f2ee0248358301c90db961f559b07910a0f4069d55c7071f60f9cea81c55"
 }
