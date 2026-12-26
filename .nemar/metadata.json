@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "The Ashtanga Vinyasa Yoga Data Set",
-  "description": "A BIDS-NIRS conversion of raw continuous-wave fNIRS intensity recordings from one participant practicing Ashtanga Vinyasa yoga at home. It contains seven sessions totaling about 7.99 hours, recorded with a NIRx NIRSport at 7.8125 Hz. Each recording has 40 amplitude channels from 20 source-detector pairs at 760 and 850 nm.",
-  "methods_description": "Data were recorded with a NIRx NIRSport system at 7.8125 Hz during home yoga practice. The system used 760 and 850 nm wavelengths and 20 source-detector pairs (40 channels). fNIRS columns from iMotions tables were converted to SNIRF without filtering or rescaling. Original sampling rate and missing values were retained.",
+  "description": "Raw fNIRS intensity recordings from a single participant practicing Ashtanga Vinyasa yoga at home across seven sessions, totaling about 8 hours. Data were recorded with a NIRx NIRSport at 7.8125 Hz using 40 continuous-wave channels at 760 and 850 nm, and are converted to BIDS-NIRS in SNIRF format. The dataset supports study of real-world, in-the-wild brain activity measurement during physical practice.",
+  "methods_description": "fNIRS was recorded with a NIRx NIRSport (7.8125 Hz) at home during seven yoga sessions. Each recording has 40 continuous-wave amplitude channels from 20 source-detector pairs at 760 and 850 nm. The data were exported from an iMotions table and converted to SNIRF without filtering or rescaling.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -19,10 +19,12 @@
       "term": "fNIRS"
     },
     {
-      "term": "yoga"
+      "term": "Yoga",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D015013"
     },
     {
-      "term": "Ashtanga Vinyasa"
+      "term": "Ashtanga Vinyasa yoga"
     },
     {
       "term": "real-world neuroimaging"
@@ -83,8 +85,7 @@
     ".sh",
     ".snirf",
     ".tsv",
-    ".txt",
     ".yml"
   ],
-  "source_hash": "be575c0b94ae4e81d3963a4941ee96eeb0b4104cdf7c6a3852cababd164eb440"
+  "source_hash": "49bbfc5f9e1d2730db76dea815543accece071bab44e3590b3f3f6f4059065c8"
 }
