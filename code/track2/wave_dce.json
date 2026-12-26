@@ -16,10 +16,10 @@
     "derivatives/fnirs-montage/paper_placements.tsv": "46c9ff49d107d93672767ac67e408d7f2a011485add40adbec93e336f9bdcca5"
    },
    "manifest_sha256": "2c5b2b00403fe3f3af7cbd1c09d69d577c4733d757f3f00a6e689bb5586e6bf7",
-   "path": "/voyager/ceph/groups/sdp190/bpinto/fnirs-bids-20261104/audit317/geom_d0_1111/prod/nm000812",
+   "path": "./fnirs-bids-20261104/audit317/geom_d0_1111/prod/nm000812",
    "qa": {
     "detail": "PASS entry tiers ['T7p'] (entry code geomd0_v13, utc 2026-11-11T20:15:45Z, status final under the revised rule: every READY tree of this code )",
-    "pass_json": "/voyager/ceph/groups/sdp190/bpinto/fnirs-bids-20261104/audit317/montage_qa_1111/PASS.json",
+    "pass_json": "./fnirs-bids-20261104/audit317/montage_qa_1111/PASS.json",
     "pass_json_sha256": "614274f0d291b37a2854d11c457bc78c4e0440252426c962a26fb22f7ab35873",
     "state": "pass"
    },
@@ -38,7 +38,7 @@
    "n_files": 7,
    "qa": {
     "detail": "PASS entry tiers ['T7p'] (entry code geomd0_v13, utc 2026-11-11T20:15:45Z, status final under the revised rule: every READY tree of this code )",
-    "pass_json": "/voyager/ceph/groups/sdp190/bpinto/fnirs-bids-20261104/audit317/montage_qa_1111/PASS.json",
+    "pass_json": "./fnirs-bids-20261104/audit317/montage_qa_1111/PASS.json",
     "pass_json_sha256": "614274f0d291b37a2854d11c457bc78c4e0440252426c962a26fb22f7ab35873",
     "state": "pass"
    },

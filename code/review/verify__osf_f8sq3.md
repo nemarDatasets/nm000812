@@ -1,6 +1,6 @@
 VERIFY: RESOLVED
-Scope (lane 9, 2026-11-05 ~11:45Z): corrected tree /voyager/ceph/groups/sdp190/bpinto/fnirs-bids-20261104/l9/f8sq3/bids (converter 9f43008597, keep_filled_rows fix 21d9fed) that is to replace the deposited tree work/osf_f8sq3/bids (NEMAR nm000812, converter 7c18783a3b). l9/f8sq3/update.sh has NOT run yet (no update.log/changed_files.txt; deposit repo still at "Update NEMAR metadata (pipeline: validated)").
-keep_filled_rows RESOLVED Independent count, streaming each source csv from /voyager/ceph/groups/sdp190/bpinto/fnirs500-20261103/data/osf/f8sq3/data/session<k>-*.zip (python csv; rows after the '#' block whose 40 '760|850: Source s - Detector d' cells are not all empty; equals the count of rows with a Frame value in every session):
+Scope (lane 9, 2026-11-05 ~11:45Z): corrected tree ./fnirs-bids-20261104/l9/f8sq3/bids (converter 9f43008597, keep_filled_rows fix 21d9fed) that is to replace the deposited tree work/osf_f8sq3/bids (NEMAR nm000812, converter 7c18783a3b). l9/f8sq3/update.sh has NOT run yet (no update.log/changed_files.txt; deposit repo still at "Update NEMAR metadata (pipeline: validated)").
+keep_filled_rows RESOLVED Independent count, streaming each source csv from ./fnirs500-20261103/data/osf/f8sq3/data/session<k>-*.zip (python csv; rows after the '#' block whose 40 '760|850: Source s - Detector d' cells are not all empty; equals the count of rows with a Frame value in every session):
   ses-1 src 23673 | corrected 23673 | deposited 23673
   ses-2 src 35827 | corrected 35827 | deposited 29017 (= src rows with all 40 cells numeric: 29017)
   ses-3 src 37005 | corrected 37005 | deposited 36941 (36941)
@@ -18,7 +18,7 @@ Gate: l9/f8sq3/gate.log GATE_OK; validator 0 errors; roundtrip 7/7 ok/data_exact
 
 --- previous verify ---
 VERIFY: RESOLVED
-P1-1 RESOLVED /voyager/ceph/groups/sdp190/bpinto/fnirs-bids-20261104/code/7c18783a3b/scripts/fnirs_bids/configs/osf_f8sq3.json table.time_scale = 0.128; the SNIRF /nirs/data1/time in all 7 files under /voyager/ceph/groups/sdp190/bpinto/fnirs-bids-20261104/work/osf_f8sq3/bids starts at 0 with median step 0.128 s (ses-1 has 23,673 samples and ends at 3030.02 s, matching the source Timestamp span of 3030.03 s); SamplingFrequency is 7.8125 in all 7 _nirs.json; README known-gaps line gives "0.128 s (7.8125 Hz, checked against the source ms Timestamp)"
+P1-1 RESOLVED ./fnirs-bids-20261104/code/7c18783a3b/scripts/fnirs_bids/configs/osf_f8sq3.json table.time_scale = 0.128; the SNIRF /nirs/data1/time in all 7 files under ./fnirs-bids-20261104/work/osf_f8sq3/bids starts at 0 with median step 0.128 s (ses-1 has 23,673 samples and ends at 3030.02 s, matching the source Timestamp span of 3030.03 s); SamplingFrequency is 7.8125 in all 7 _nirs.json; README known-gaps line gives "0.128 s (7.8125 Hz, checked against the source ms Timestamp)"
 
 # Fix-verification osf_f8sq3 (l8, 2026-11-05)
 - STATE: last line `2026-11-05T09:26:13Z fb-l7c-f1-0923 STATE gated_ok`. Snapshot is bids/code/summary.json converter_commit = 7c18783a3b; n_ok 7/7, rt_all true. The conv/gate_report.json verdict is GATE_OK.

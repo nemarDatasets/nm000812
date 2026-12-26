@@ -1,9 +1,13 @@
-1.0.16 2026-12-02
+1.0.17	2026-12-26
+  - Reconciled the README inventory with the seven fNIRS sessions. Home videos, source documents, the paper PDF and other signals are excluded.
+  - Clarified detector counts and participant metadata, removed dated source filenames and local paths from code, and refreshed NeuralReport and LICENSE.
+
+1.0.16	2026-12-02
   - 2026-12-25 NEMAR admin edit: removed sourcedata/ (original source files); no recording, channel or event file changed.
   - README and sourcedata/README: updated inventory so the removed paper PDF is no longer listed as included, cited article DOI 10.3390/brainsci11060742, updated version labels to 1.0.16, removed private-copy and no-licence boilerplate, and updated code/README and code/qc/README to match removed QC PNG plots.
   - dataset_description.json: deduplicated EthicsApprovals and set Version to 1.0.16 (was 1.0.15).
 
-1.0.15 2026-12-02
+1.0.15	2026-12-02
   - Enrichment: SourceDatasets DOI bare.
   - Enrichment: README citation section.
   - Enrichment: README licence/ethics status.
@@ -11,18 +15,18 @@
   - Enrichment: removed stale file reference sourcedata/paper/10.3390_brainsci11060742.pdf from README.
   - Version in dataset_description.json set to 1.0.15 (was 1.0.14).
 
-1.0.14 2026-11-29
+1.0.14	2026-11-29
   - README title set to the dataset Name "The Ashtanga Vinyasa Yoga Data Set" (it was "Real-world fNIRS during home practice of Ashtanga Vinyasa yoga in one participant (Dybvik and Steinert 2021)").
   - Version in dataset_description.json set to 1.0.14 (was 1.0.13).
 
-1.0.13 2026-11-29
+1.0.13	2026-11-29
   - Name set to the upstream title "The Ashtanga Vinyasa Yoga Data Set" (it was "The Ashtanga Vinyasa Yoga Data Set (fNIRS)").
   - Removed (images, documents or editor debris flagged by the identifier screen; none is a recording): code/qc/ (3: channels_distribution.png, channels_quality.png, channels_sd_heatmap.png); sourcedata/paper/ (1: 10.3390_brainsci11060742.pdf).
   - The QC plots in code/qc/ can be regenerated with the conversion code; the QC summary in the README is unchanged.
   - The paper PDF copy was removed; the paper stays cited by DOI in ReferencesAndLinks.
   - Version in dataset_description.json set to 1.0.13 (was 1.0.12).
 
-1.0.12 2026-11-28
+1.0.12	2026-11-28
   - SNIRF files: unknown optode positions stored as NaN instead of placeholder numbers.
   - No data value was changed; README and *_nirs.json sidecars document the above.
 1.0.11
@@ -32,8 +36,8 @@
   - Version 1.0.10 recorded in dataset_description.json; root LICENSE added (official CC-BY-4.0 text).
 
 1.0.9
-  - README: the 'private copy, not for publication' wording replaced; the licence of the source permits redistribution.
-  - dataset_description.json: GeneratedBy no longer describes the conversion as made for a private copy.
+  - README: the earlier redistribution restriction removed; the licence of the source permits redistribution.
+  - dataset_description.json: GeneratedBy updated to reflect the redistribution rights.
 
 1.0.8
   - Removed the outdated README note saying that original files are not included under sourcedata/; signal data were not changed
@@ -70,9 +74,9 @@
   - code/processing/ added: config.py (MNE-BIDS-Pipeline-style settings for this dataset) and fnirs_pipeline.py: one command (`python code/processing/fnirs_pipeline.py --config code/processing/config.py`) runs optical density, scalp-coupling index, TDDR, Beer-Lambert law, band-pass, epochs and evoked responses into derivatives/.
   - Name changed to "Real-world fNIRS during Ashtanga Vinyasa yoga (Dybvik and Steinert 2021)" (was "The Ashtanga Vinyasa Yoga Data Set (fNIRS)").
 
-1.0.1 2026-11-05
+1.0.1	2026-11-05
   - Data correction: the first conversion dropped every sample row in which any channel held NaN (table reader option
     keep_filled_rows). Five of the seven recordings lost samples (sub-01 ses-2, ses-3, ses-4, ses-5, ses-7). The SNIRF files now
     keep every row of the source export; NaN cells stay NaN. Sidecars, README and code/summary.json updated accordingly.
-1.0.0 2026-11-05
+1.0.0	2026-11-05
   - Initial private deposit.

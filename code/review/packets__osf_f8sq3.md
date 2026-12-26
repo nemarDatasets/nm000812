@@ -1,9 +1,9 @@
 # Review packet: osf_f8sq3
 
 - cid: osf:f8sq3 | family: table | census format: generic:csv | device: unknown | licence: CC-BY-4.0 | census hours unknown | census participants unknown
-- BIDS tree: /voyager/ceph/groups/sdp190/bpinto/fnirs-bids-20261104/work/osf_f8sq3/bids
-- converter snapshot: /voyager/ceph/groups/sdp190/bpinto/fnirs-bids-20261104/code/7c18783a3b/scripts/fnirs_bids (commit 7c18783a3b)
-- dataset config: /voyager/ceph/groups/sdp190/bpinto/fnirs-bids-20261104/code/7c18783a3b/scripts/fnirs_bids/configs/osf_f8sq3.json
+- BIDS tree: ./fnirs-bids-20261104/work/osf_f8sq3/bids
+- converter snapshot: ./fnirs-bids-20261104/code/7c18783a3b/scripts/fnirs_bids (commit 7c18783a3b)
+- dataset config: ./fnirs-bids-20261104/code/7c18783a3b/scripts/fnirs_bids/configs/osf_f8sq3.json
 
 ## Gate report
 ```json

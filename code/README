@@ -1,10 +1,7 @@
-# code/ of this NEMAR deposit
+# Conversion and quality checks
 
-- conversion/scripts/: the fnirs_bids converter exactly as it was at commit 9f43008597 (the commit that wrote this tree; GeneratedBy in dataset_description.json), with this dataset's config (conversion/scripts/fnirs_bids/configs/osf_f8sq3.json when one was used).
-- conversion/inputs/: the census/plan records the converter reads for this dataset (file list, formats, metadata).
-- conversion/run.sh: re-runs the conversion from sourcedata/osf_f8sq3/ into a new directory (python + requirements.txt).
-- pipeline/: gate, load-check, deposit, QC and enrich scripts used by the campaign.
-- review/: the code review of this conversion, its fix verification, gate report, load check and deposit verification.
-- qc/: unit check (units.json) and channel-distribution check (channels.json, recordings.tsv); see qc/README.
-- processing/: config.py (MNE-BIDS-Pipeline-style settings) + fnirs_pipeline.py: one-command processing into derivatives/.
-- summary.json: conversion summary written by the converter.
+The converter is based on snapshot 9f43008597. The bundled scripts and review records have been edited to remove local paths, contact addresses and dated input filenames. Historical reports describe the conversion stage indicated in each file.
+
+To use conversion/run.sh, set OSF_SOURCE to the local OSF project root containing the seven original session archives under data/. The script reads the session CSV names from those archives at runtime. Keep the source material and scratch output private. The original conversion predates the optode coordinate correction documented in CHANGES.
+
+The processing directory contains optional analysis scripts. The qc directory contains unit and channel checks. The pipeline and review directories document the original workflow and depend on external tools and resources.

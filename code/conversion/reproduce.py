@@ -20,6 +20,16 @@ def reroot(x):
     return x
 plan = reroot(plan); row = reroot(row)
 meas = reroot(json.load(open(os.path.join(a.inputs, 'census_measure.json'))))
+# Resolve dated archive and member names only in the local source directory.
+from pathlib import Path
+from zipfile import ZipFile
+for recording in meas['recordings']:
+    session = recording['path']
+    archive, = (Path(src) / 'data').glob(session + '-*.zip')
+    with ZipFile(archive) as z:
+        member, = [info.filename for info in z.infolist()
+                   if info.filename.endswith('.csv') and info.file_size == recording['size']]
+    recording['path'] = archive.relative_to(src).as_posix() + '!' + member
 C.load_plan = lambda pid: plan
 C.load_row = lambda cid: row
 C.load_measure = lambda cid: meas

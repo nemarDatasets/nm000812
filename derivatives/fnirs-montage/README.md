@@ -1,4 +1,4 @@
-# fnirs-montage derivative of nm000812 (tier T7p: placements stated in the paper text)
+# fnirs-montage derivative of The Ashtanga Vinyasa Yoga Data Set (tier T7p: placements stated in the paper text)
 
 The recordings of this dataset carry no optode positions. This derivative (geomd0_v13, base commit `139712330d4adc4a7400b032362049b1569275db`, refs/remotes/origin/main of the paper-lane clone) records the placements the dataset's own paper text and README state, with the quoted line, file and line number as evidence. Raw files are not modified.
 
@@ -16,6 +16,6 @@ fsaverage MRI (FreeSurfer surface RAS) coordinates in millimetres. fsaverage's t
 
 ## This dataset
 
-- Text files read: 3 (sourcedata/paper/10.3390_brainsci11060742.txt, sourcedata/paper/LICENSE.txt, README); unread: 0.
+- Historical inputs at the base commit (the paper is now cited by DOI 10.3390/brainsci11060742 and the source documents are omitted). Text files read: 3 (sourcedata/paper/10.3390_brainsci11060742.txt, sourcedata/paper/LICENSE.txt, README); unread: 0.
 - Evidence rows: 18 ({'label:detector': 10, 'label:source': 8}); distinct 10-05 names: AF3, AF4, AF7, AF8, AFz, F3, F4, F5, F6, Fp1, Fp2, Fpz, Fz.
 - Explicitly numbered optodes: 8 sources, 5 detectors.

@@ -6,7 +6,7 @@
   {
    "file": "sub-01/ses-1/nirs/sub-01_ses-1_task-yoga_nirs.snirf",
    "warnings": [
-    "Did not find any events.tsv associated with sub-01_ses-1_task-yoga.\n\nThe search strings were:\n/voyager/ceph/groups/sdp19",
+    "Did not find any events.tsv associated with sub-01_ses-1_task-yoga.\n\nThe search strings were:\n[local search path omitted]",
     "Extraction of measurement date from SNIRF file failed. The date is being set to January 1st, 2000, instead of unknownunk"
    ],
    "n_ch": 40,
@@ -34,7 +34,7 @@
   {
    "file": "sub-01/ses-2/nirs/sub-01_ses-2_task-yoga_nirs.snirf",
    "warnings": [
-    "Did not find any events.tsv associated with sub-01_ses-2_task-yoga.\n\nThe search strings were:\n/voyager/ceph/groups/sdp19",
+    "Did not find any events.tsv associated with sub-01_ses-2_task-yoga.\n\nThe search strings were:\n[local search path omitted]",
     "Extraction of measurement date from SNIRF file failed. The date is being set to January 1st, 2000, instead of unknownunk",
     "Found jitter of 539811.776204% in sample times. Note that MNE-Python does not currently support SNIRF files with non-uni"
    ],
@@ -63,7 +63,7 @@
   {
    "file": "sub-01/ses-3/nirs/sub-01_ses-3_task-yoga_nirs.snirf",
    "warnings": [
-    "Did not find any events.tsv associated with sub-01_ses-3_task-yoga.\n\nThe search strings were:\n/voyager/ceph/groups/sdp19",
+    "Did not find any events.tsv associated with sub-01_ses-3_task-yoga.\n\nThe search strings were:\n[local search path omitted]",
     "Extraction of measurement date from SNIRF file failed. The date is being set to January 1st, 2000, instead of unknownunk",
     "Found jitter of 5489.166868% in sample times. Note that MNE-Python does not currently support SNIRF files with non-unifo"
    ],
@@ -92,7 +92,7 @@
   {
    "file": "sub-01/ses-4/nirs/sub-01_ses-4_task-yoga_nirs.snirf",
    "warnings": [
-    "Did not find any events.tsv associated with sub-01_ses-4_task-yoga.\n\nThe search strings were:\n/voyager/ceph/groups/sdp19",
+    "Did not find any events.tsv associated with sub-01_ses-4_task-yoga.\n\nThe search strings were:\n[local search path omitted]",
     "Extraction of measurement date from SNIRF file failed. The date is being set to January 1st, 2000, instead of unknownunk",
     "Found jitter of 392022.139437% in sample times. Note that MNE-Python does not currently support SNIRF files with non-uni"
    ],
@@ -121,7 +121,7 @@
   {
    "file": "sub-01/ses-5/nirs/sub-01_ses-5_task-yoga_nirs.snirf",
    "warnings": [
-    "Did not find any events.tsv associated with sub-01_ses-5_task-yoga.\n\nThe search strings were:\n/voyager/ceph/groups/sdp19",
+    "Did not find any events.tsv associated with sub-01_ses-5_task-yoga.\n\nThe search strings were:\n[local search path omitted]",
     "Extraction of measurement date from SNIRF file failed. The date is being set to January 1st, 2000, instead of unknownunk",
     "Found jitter of 154245.112676% in sample times. Note that MNE-Python does not currently support SNIRF files with non-uni"
    ],
@@ -150,7 +150,7 @@
   {
    "file": "sub-01/ses-6/nirs/sub-01_ses-6_task-yoga_nirs.snirf",
    "warnings": [
-    "Did not find any events.tsv associated with sub-01_ses-6_task-yoga.\n\nThe search strings were:\n/voyager/ceph/groups/sdp19",
+    "Did not find any events.tsv associated with sub-01_ses-6_task-yoga.\n\nThe search strings were:\n[local search path omitted]",
     "Extraction of measurement date from SNIRF file failed. The date is being set to January 1st, 2000, instead of unknownunk"
    ],
    "n_ch": 40,
@@ -178,7 +178,7 @@
   {
    "file": "sub-01/ses-7/nirs/sub-01_ses-7_task-yoga_nirs.snirf",
    "warnings": [
-    "Did not find any events.tsv associated with sub-01_ses-7_task-yoga.\n\nThe search strings were:\n/voyager/ceph/groups/sdp19",
+    "Did not find any events.tsv associated with sub-01_ses-7_task-yoga.\n\nThe search strings were:\n[local search path omitted]",
     "Extraction of measurement date from SNIRF file failed. The date is being set to January 1st, 2000, instead of unknownunk",
     "Found jitter of 2595.807209% in sample times. Note that MNE-Python does not currently support SNIRF files with non-unifo"
    ],
