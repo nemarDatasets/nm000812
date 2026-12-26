@@ -18,7 +18,7 @@ Each recording has 40 continuous-wave amplitude channels from 20 source–detect
 
 ## Supporting files
 
-The `code/` directory contains conversion and analysis scripts and historical quality checks. The montage derivative under `derivatives/fnirs-montage/` describes template placements based on the paper. These coordinates were not measured on the participant. The signal quality report is in `derivatives/neuralreport/report.html`.
+The `code/` directory contains analysis and pipeline scripts and historical quality checks. The conversion scripts are not part of this release. The montage derivative under `derivatives/fnirs-montage/` describes template placements based on the paper. These coordinates were not measured on the participant. The signal quality report is in `derivatives/neuralreport/report.html`.
 
 ## Ethics and consent
 

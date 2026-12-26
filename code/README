@@ -1,7 +1,5 @@
-# Conversion and quality checks
+# Processing and quality checks
 
-The converter is based on snapshot 9f43008597. The bundled scripts and review records have been edited to remove local paths, contact addresses and dated input filenames. Historical reports describe the conversion stage indicated in each file.
+The recordings were converted with converter snapshot 9f43008597. The conversion scripts and review records are not part of this release, so the conversion cannot be rerun from here. The original conversion predates the optode coordinate correction documented in CHANGES. The bundled scripts have been edited to remove local paths, contact addresses and dated input filenames.
 
-To use conversion/run.sh, set OSF_SOURCE to the local OSF project root containing the seven original session archives under data/. The script reads the session CSV names from those archives at runtime. Keep the source material and scratch output private. The original conversion predates the optode coordinate correction documented in CHANGES.
-
-The processing directory contains optional analysis scripts. The qc directory contains unit and channel checks. The pipeline and review directories document the original workflow and depend on external tools and resources.
+The processing directory contains optional analysis scripts. The qc directory contains unit and channel checks. The pipeline directory documents the original workflow and depends on external tools and resources. It still names folders that are not included.

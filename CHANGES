@@ -1,3 +1,6 @@
+1.0.18	2026-12-26
+  - README, code/README and GeneratedBy: removed references to the conversion scripts and review records, which are no longer part of this release. No recording changed.
+
 1.0.17	2026-12-26
   - Reconciled the README inventory with the seven fNIRS sessions. Home videos, source documents, the paper PDF and other signals are excluded.
   - Clarified detector counts and participant metadata, removed dated source filenames and local paths from code, and refreshed NeuralReport and LICENSE.
