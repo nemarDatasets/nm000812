@@ -2,7 +2,7 @@
   "qc_passed": true,
   "generated_at": "2026-12-26T19:36:31+00:00",
   "dataset_id": "nm000812",
-  "dataset_title": "The Ashtanga Vinyasa Yoga Data Set",
+  "dataset_title": "The Ashtanga Vinyasa Yoga Data Set (fNIRS during home practice, one participant)",
   "modality": "fnirs",
   "wrapper_class": "BidsFnirs",
   "tier": "light",

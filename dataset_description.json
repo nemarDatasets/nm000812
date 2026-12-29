@@ -1,5 +1,5 @@
 {
-  "Name": "The Ashtanga Vinyasa Yoga Data Set",
+  "Name": "The Ashtanga Vinyasa Yoga Data Set (fNIRS during home practice, one participant)",
   "BIDSVersion": "1.10.0",
   "DatasetType": "raw",
   "License": "CC-BY-4.0",
@@ -14,7 +14,7 @@
   ],
   "GeneratedBy": [
     {
-      "Name": "fnirs_bids converter (ieeg-discovery-agent, scripts/fnirs_bids)",
+      "Name": "fnirs_bids converter",
       "Version": "9f43008597",
       "Description": "Conversion of the public release to BIDS-NIRS"
     }
@@ -33,5 +33,5 @@
   "Funding": [
     "Norges Teknisk-Naturvitenskapelige Universitet, SO position"
   ],
-  "Version": "1.0.18"
+  "Version": "1.0.19"
 }

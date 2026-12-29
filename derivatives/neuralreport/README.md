@@ -1,6 +1,6 @@
 # NeuralReport Quality Control & Feasibility Report
 
-Automated signal quality and feasibility summary for `The Ashtanga Vinyasa Yoga Data Set`.
+Automated signal quality and feasibility summary for `The Ashtanga Vinyasa Yoga Data Set (fNIRS during home practice, one participant)`.
 
 - **QC Status**: PASSED
 - **Modality**: FNIRS
