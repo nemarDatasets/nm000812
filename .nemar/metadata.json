@@ -1,9 +1,9 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
-  "title": "The Ashtanga Vinyasa Yoga Data Set",
-  "description": "Raw fNIRS intensity recordings from a single participant practicing Ashtanga Vinyasa yoga at home across seven sessions, totaling about 8 hours. Data were recorded with a NIRx NIRSport at 7.8125 Hz using 40 continuous-wave channels at 760 and 850 nm, and are converted to BIDS-NIRS in SNIRF format. The dataset supports study of real-world, in-the-wild brain activity measurement during physical practice.",
-  "methods_description": "fNIRS was recorded with a NIRx NIRSport (7.8125 Hz) at home during seven yoga sessions. Each recording has 40 continuous-wave amplitude channels from 20 source-detector pairs at 760 and 850 nm. The data were exported from an iMotions table and converted to SNIRF without filtering or rescaling.",
+  "title": "The Ashtanga Vinyasa Yoga Data Set (fNIRS during home practice, one participant)",
+  "description": "Raw continuous-wave fNIRS recordings from one participant practicing Ashtanga Vinyasa yoga at home across seven sessions, totaling about 8 hours. Data were acquired with a NIRx NIRSport at 7.8125 Hz using 20 source-detector pairs at 760 and 850 nm, and are provided in BIDS-NIRS (SNIRF) format. The release supports study of real-world brain activity measured with fNIRS during movement and meditative practice.",
+  "methods_description": "Recordings were made with a NIRx NIRSport (7.8125 Hz) with 40 continuous-wave amplitude channels from 20 source-detector pairs at 760 and 850 nm, exported from an iMotions table and converted to SNIRF without filtering or rescaling. Five recordings contain missing samples in some channels.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -19,20 +19,19 @@
       "term": "fNIRS"
     },
     {
-      "term": "Yoga",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D015013"
+      "term": "yoga"
     },
     {
-      "term": "Ashtanga Vinyasa yoga"
-    },
-    {
-      "term": "real-world neuroimaging"
+      "term": "Ashtanga Vinyasa"
     },
     {
       "term": "Spectroscopy, Near-Infrared",
       "subject_scheme": "MeSH",
+      "scheme_uri": "https://id.nlm.nih.gov/mesh/",
       "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
+    },
+    {
+      "term": "real-world brain imaging"
     },
     {
       "term": "SNIRF"
@@ -75,7 +74,7 @@
     "nirs"
   ],
   "sizes": [
-    "205 MB (21 files)"
+    "71.06 MB (8 files)"
   ],
   "formats": [
     ".html",
@@ -87,5 +86,5 @@
     ".tsv",
     ".yml"
   ],
-  "source_hash": "49bbfc5f9e1d2730db76dea815543accece071bab44e3590b3f3f6f4059065c8"
+  "source_hash": "7700f56ec6909f56c665d1b751a4ced947a31678a24910a0003fd71737c28d2a"
 }
