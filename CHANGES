@@ -1,12 +1,13 @@
 1.0.19	2026-12-29
   - Name and title: kept the title of the source and added what the data are. GeneratedBy: converter name shortened.
   - This history shortened. No recording changed.
+  - README: scope shortened; comments in code/pipeline/ cleaned.
 
 1.0.18	2026-12-26
   - README, code/README and GeneratedBy: removed references to the conversion scripts and review records, which are no longer part of this release. No recording changed.
 
 1.0.17	2026-12-26
-  - Reconciled the README inventory with the seven fNIRS sessions. Home videos, source documents, the paper PDF and other signals are excluded.
+  - Reconciled the README inventory with the seven fNIRS sessions.
   - Clarified detector counts and participant metadata, removed dated source filenames and local paths from code, and refreshed NeuralReport and LICENSE.
 
 1.0.16	2026-12-02

@@ -10,7 +10,7 @@ Please cite the dataset and the associated paper by Dybvik and Steinert (2021), 
 
 ## Scope and conversion
 
-The label `task-yoga` denotes the home practice. Sessions 1 through 7 follow the numbering of the OSF archives. Each session contains one continuous recording converted from the fNIRS columns of an iMotions table. The source archives, 15 video files (nine WMV and six MP4), including home-practice videos, EEG and ECG streams, stimulus columns, source documents and paper PDF are excluded from this revision. There are no event tables or supplementary media.
+The label `task-yoga` denotes the home practice. Sessions 1 through 7 follow the numbering of the OSF archives. Each session contains one continuous recording converted from the fNIRS columns of an iMotions table. This copy holds the fNIRS recordings and their tables only. There are no event tables.
 
 The NIRx NIRSport recorded at 7.8125 Hz (reported as 7.81 Hz in the paper). Elapsed time is the difference from the first fNIRS frame number multiplied by 0.128 seconds. The converter retained the original sampling rate and missing values without filtering or rescaling. Five recordings contain missing samples in some channels.
 
