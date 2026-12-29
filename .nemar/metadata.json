@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "The Ashtanga Vinyasa Yoga Data Set (fNIRS during home practice, one participant)",
-  "description": "This dataset contains raw continuous-wave fNIRS intensity recordings from one participant practicing Ashtanga Vinyasa yoga at home across seven sessions, totaling about 8 hours. Data were recorded with a NIRx NIRSport at 7.8125 Hz using 20 source-detector pairs at 760 and 850 nm, and are converted to BIDS-NIRS in SNIRF format. It supports research on brain activity measured during real-world movement and mind-body practice.",
-  "methods_description": "Recordings were acquired with a NIRx NIRSport system at 7.8125 Hz, with 40 continuous-wave amplitude channels from 20 source-detector pairs at 760 and 850 nm. Data were exported from iMotions tables and converted to SNIRF without filtering or rescaling. The optode montage is a template based on the associated paper and was not measured on the participant.",
+  "description": "This dataset contains raw continuous-wave fNIRS intensity recordings from one participant practicing Ashtanga Vinyasa yoga at home across seven sessions, totaling about 8 hours. Data were recorded with a NIRx NIRSport at 7.8125 Hz using 20 source-detector pairs at 760 and 850 nm, and converted to BIDS-NIRS (SNIRF). It supports research on real-world, movement-rich brain activity measurement.",
+  "methods_description": "Recordings were made with a NIRx NIRSport (7.8125 Hz) with 40 continuous-wave amplitude channels from 20 source-detector pairs at 760 and 850 nm, exported via iMotions and converted to SNIRF without filtering or rescaling. Seven sessions of home Ashtanga Vinyasa yoga practice were recorded from one participant.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -28,11 +28,12 @@
       "term": "real-world neuroimaging"
     },
     {
-      "term": "home practice"
+      "term": "SNIRF"
     },
     {
       "term": "Spectroscopy, Near-Infrared",
       "subject_scheme": "MeSH",
+      "scheme_uri": "https://id.nlm.nih.gov/mesh/",
       "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
     }
   ],
