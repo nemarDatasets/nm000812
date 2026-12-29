@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "The Ashtanga Vinyasa Yoga Data Set (fNIRS during home practice, one participant)",
-  "description": "Raw fNIRS intensity recordings from one participant practicing Ashtanga Vinyasa yoga at home, collected across seven sessions totaling about 8 hours. Recordings were made with a NIRx NIRSport using 40 continuous-wave channels (20 source-detector pairs at 760 and 850 nm) and converted to BIDS-NIRS. The data support research on real-world brain activity measurement during physical movement and yoga practice.",
-  "methods_description": "fNIRS was recorded with a NIRx NIRSport at 7.8125 Hz, with 40 continuous-wave amplitude channels from 20 source-detector pairs at 760 and 850 nm. Each session is one continuous recording converted from the fNIRS columns of an iMotions table into SNIRF files. The original sampling rate and missing values were retained without filtering or rescaling.",
+  "description": "This dataset contains raw continuous-wave fNIRS intensity recordings from one participant practicing Ashtanga Vinyasa yoga at home across seven sessions, totaling about 8 hours. Data were recorded with a NIRx NIRSport at 7.8125 Hz using 20 source-detector pairs at 760 and 850 nm, and are converted to BIDS-NIRS in SNIRF format. It supports research on brain activity measured during real-world movement and mind-body practice.",
+  "methods_description": "Recordings were acquired with a NIRx NIRSport system at 7.8125 Hz, with 40 continuous-wave amplitude channels from 20 source-detector pairs at 760 and 850 nm. Data were exported from iMotions tables and converted to SNIRF without filtering or rescaling. The optode montage is a template based on the associated paper and was not measured on the participant.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -19,11 +19,6 @@
       "term": "fNIRS"
     },
     {
-      "term": "Spectroscopy, Near-Infrared",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
-    },
-    {
       "term": "yoga"
     },
     {
@@ -33,7 +28,12 @@
       "term": "real-world neuroimaging"
     },
     {
-      "term": "SNIRF"
+      "term": "home practice"
+    },
+    {
+      "term": "Spectroscopy, Near-Infrared",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
     }
   ],
   "related_identifiers": [
@@ -85,5 +85,5 @@
     ".tsv",
     ".yml"
   ],
-  "source_hash": "2d94dc4dc854b0d131be9b3d71c00f357f02cafb341d2b55ddd2213a30d21ce0"
+  "source_hash": "cb242629055c99b321a727db60599aaf474664a34a1ce0532ac6f25079c117f0"
 }
