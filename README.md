@@ -1,3 +1,5 @@
+[![DOI](https://img.shields.io/badge/DOI-10.82901%2Fnemar.nm000812-blue)](https://doi.org/10.82901/nemar.nm000812)
+
 # The Ashtanga Vinyasa Yoga Data Set (fNIRS during home practice, one participant)
 
 This BIDS-NIRS release contains raw fNIRS intensity measurements from one participant practicing Ashtanga Vinyasa yoga at home. The seven SNIRF files cover all seven sessions, totaling 7.9893 hours. The first session was a pilot shortened by software problems.
